@@ -13,7 +13,9 @@ _Last updated: 2026-12-15_
 
 ## Active
 
-No active research — run `/new-research` to start one.
+| Research | Type | Started | Status |
+|---|---|---|---|
+| [Indonesian Casual Mobile Gamer Usage Behavior](research/2026-12-15-indonesia-casual-mobile-gamer-behavior/) | litreview | 2026-12-15 | Active — plan in review |
 
 ## Closed &amp; archived
 
