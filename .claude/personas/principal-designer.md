@@ -61,7 +61,7 @@ Designer on `/close-research`. Every entry traces to a study's evidence.
 ## <Category, e.g. Motivation & retention>
 
 ### <Pattern name>
-- **Kind:** benchmark-observed | usability-finding | reference-library observed (Mobbin; not first-party captured)
+- **Kind:** benchmark-observed | usability-finding | reference-library observed (<site>; not first-party captured)
 - **Where seen:** <study-folder> (<evidence link>), <study-folder> (…)
 - **When it works:** <conditions>
 - **When it backfires:** <conditions>
@@ -73,8 +73,10 @@ further — e.g. `benchmark-observed (literature-grounded)` for a pattern whose 
 externally cited rather than seen live (the form litreview-sourced patterns actually use).
 Qualifiers describe how a base kind was arrived at; they never replace it.
 
-- `reference-library observed (Mobbin; not first-party captured)` — the pattern was seen in
-  Mobbin's curated library, not captured by this workspace. **Where seen** cites the Mobbin
+- `reference-library observed (<site>; not first-party captured)` — the pattern was seen on
+  a public gallery (Game UI Database, a store listing, …), not captured by this workspace.
+  Only `shipped` gallery rows qualify; a Dribbble/Behance `concept` never supports a pattern.
+  Older entries say `(Mobbin; …)` and stay as written. **Where seen** cites the source
   URL(s) and the study; **Evidence** cites the study's `references.md`, never an image path
   (reference images are gitignored and must never appear in a committed file). Such an entry
   may state that a pattern is widely shipped; it may **not** state that we observed the

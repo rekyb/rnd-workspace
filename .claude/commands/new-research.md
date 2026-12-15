@@ -82,12 +82,14 @@ Follow these steps exactly:
    **Benchmark** (the plan is what the Principal Researcher signs off on before any
    capture):
    - **You need the platforms first.** If the topic names them, draft the plan now; if not,
-     **use Mobbin to propose candidates** — `mcp__claude_ai_Mobbin__search_flows` for the
-     flow the study is about — and present the shortlist to the user rather than asking cold.
-   - **Pick a source per platform.** Mobbin is the default. Chrome requires one of the C1–C5
-     triggers from `.claude/references/mobbin-sourcing.md`, and the trigger **must be written
-     into `PLAN.md`**. Before claiming C2 ("no Mobbin coverage"), actually search — do not
-     assume.
+     **use the galleries to propose candidates** — web search and the gallery sites in
+     `.claude/references/evidence-sourcing.md` (Game UI Database's screen-type filters for
+     games) for the flow the study is about — and present the shortlist to the user rather
+     than asking cold.
+   - **Pick a source per platform:** `chrome` when the product opens free in a browser (and
+     always for C1/C3/C4), `gallery` when it can't. Write the source and the reason **into
+     `PLAN.md`**. Before choosing gallery for a product, check whether it opens in Chrome —
+     do not assume.
    - **Draft `PLAN.md`:** derive key research questions from the `## Goal`, list the
      platforms with their **Source** and (for Chrome) the trigger, and for each name the
      specific flows/screens to capture, the success criteria, and known risks.
@@ -184,15 +186,15 @@ question becomes a `Withdrawn` row. See `.claude/references/coverage-contract.md
 
 | ID | Question | Method that will answer it | Answerable by this study? |
 |---|---|---|---|
-| Q1 | <question derived from the goal> | <e.g. Mobbin capture across 4 platforms> | Yes |
+| Q1 | <question derived from the goal> | <e.g. gallery capture across 4 platforms> | Yes |
 
 ## Per-platform capture plan
 ### <platform 1>
-- **Source:** <mobbin | chrome>
-- **Chrome trigger (chrome only):** <C1 our own product | C2 no Mobbin coverage, verified by search | C3 live behaviour needed | C4 currency is the question | C5 Android-specific>
+- **Source:** <chrome | gallery>
+- **Why this source:** <chrome: opens free in a browser, or trigger C1 our own product | C3 live behaviour needed | C4 currency is the question; gallery: why Chrome can't reach it (mobile-only, paywall) and which sites>
 - **Flows/screens to capture:** <the specific flows and key screens>
 - **What we're looking for:** <the patterns/answers tied to the questions above>
-- **Risks:** <paywalls, login/PII, capture blockers — note that Mobbin sourcing removes the paywall and PII risks>
+- **Risks:** <paywalls, login/PII, capture blockers — note that gallery sourcing removes the paywall and PII risks but adds the concept-shot risk>
 
 ## Success criteria (what "done" looks like)
 - <concrete, checkable>

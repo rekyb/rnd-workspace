@@ -1,5 +1,5 @@
 ---
-description: Synthesize the active research into SYNTHESIS.md, using the template for its Type (add --docx for a Word copy, --visual for a reading copy with Mobbin images inlined).
+description: Synthesize the active research into SYNTHESIS.md, using the template for its Type (add --docx for a Word copy, --visual for a reading copy with gallery images inlined).
 argument-hint: [--docx] [--visual]
 ---
 
@@ -8,7 +8,7 @@ synthesis template is chosen by the research **type**.
 
 Arguments: `$ARGUMENTS` — `--docx` also produces a Word file (written to the study's
 gitignored `docx/` folder); `--visual` also produces a gitignored `SYNTHESIS.visual.md`
-with Mobbin reference images inlined for reading.
+with gallery reference images inlined for reading.
 
 Steps:
 
@@ -28,7 +28,8 @@ Steps:
      they appear — before continuing.
    - **Benchmark:** read `README.md`, `sources.md`, and every `platforms/*/notes.md` and
      `platforms/*/flow.md`. Note each platform's **source shape**: a `references.md` means
-     Mobbin-sourced (cite by URL, no `flow.gif`); a `screenshots/` folder means
+     gallery-sourced (cite by URL, no `flow.gif`, check each row's `shipped`/`concept`
+     Kind); a `screenshots/` folder means
      Chrome-sourced (cite by relative image path). If there are no platform notes yet,
      STOP — capture some platforms first.
    - **Usability:** read `README.md`, `test-plan.md`, and every
@@ -88,10 +89,11 @@ Steps:
       **Citation depends on the platform's source:**
       - **Chrome-sourced:** embed the capture directly with relative markdown, e.g.
         `![description](platforms/<platform>/screenshots/filename.png)`.
-      - **Mobbin-sourced:** cite the canonical Mobbin URL as a link, e.g.
-        `[<platform> — <screen>](https://mobbin.com/screens/<id>)`. **Never embed a Mobbin
-        reference image in `SYNTHESIS.md`** — it is gitignored and the file is committed.
-        Run `--visual` to read it with images.
+      - **Gallery-sourced:** cite the row's Source URL as a link, e.g.
+        `[<platform> — <screen>](https://www.gameuidatabase.com/...)`. **Never embed a
+        gallery reference image in `SYNTHESIS.md`** — it is gitignored and the file is
+        committed. Run `--visual` to read it with images. A feature's evidence must include
+        at least one `shipped` row; `concept` rows are labelled as a concept direction.
    4. **Why this feature works (rationale)** — the UX/product reasoning.
    5. **How to validate this feature in the future** — concrete next steps (usability
       test, prototype, metric, experiment…).
@@ -171,7 +173,7 @@ Steps:
 
    Report the `swapped N of M` line it prints. The output `SYNTHESIS.visual.md` is
    gitignored — never stage it, and never edit it (it is regenerated from
-   `SYNTHESIS.md`). If N is 0 and the study has Mobbin platforms, the `references.md`
+   `SYNTHESIS.md`). If N is 0 and the study has gallery platforms, the `references.md`
    URLs do not match the links in the synthesis — check both before reporting success.
 
 7. **Update the log** in the research `README.md` with a dated "synthesis written"

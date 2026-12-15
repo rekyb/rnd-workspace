@@ -33,10 +33,11 @@ Steps:
    say so.
 
    - Tell it the study's per-platform sources (from `PLAN.md`). Patterns drawn from a
-     Mobbin-sourced platform MUST use
-     **Kind:** `reference-library observed (Mobbin; not first-party captured)` and cite the
-     Mobbin URL — never a `reference/` image path, which is gitignored. See
-     `.claude/references/mobbin-sourcing.md`.
+     gallery-sourced platform MUST use
+     **Kind:** `reference-library observed (<site>; not first-party captured)` and cite the
+     source URL — never a `reference/` image path, which is gitignored. Only `shipped` rows
+     may support a pattern; `concept` rows never do. See
+     `.claude/references/evidence-sourcing.md`.
 
    For a **litreview** study the Principal Designer harvests **evidence-based design
    principles** into `PATTERNS.md` (not observed UI patterns). It must **not force UI

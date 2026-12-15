@@ -15,7 +15,7 @@ raw-data/
 # Litreview user-supplied source documents (copyright/size/PII — never committed)
 research/*/corpus/
 
-# Mobbin reference images (licensed third-party library content — never committed).
+# Gallery reference images (third-party copyright — never committed).
 # Any depth, anywhere in the repo (research/, design/, nested platform folders).
 # Directory-only pattern: the committed `references.md` mapping table is NOT matched.
 **/reference/

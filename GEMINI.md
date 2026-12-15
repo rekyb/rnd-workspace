@@ -35,7 +35,7 @@ Reading a `.claude/commands/` file as a skill:
 
 The `.claude/` prefix is a directory name, not a boundary. The references it holds
 (`active-research.md`, `coverage-contract.md`, `design-projects.md`, `design-gates.md`,
-`design-system.md`, `mobbin-sourcing.md`, `prompt-vocabulary.md`) and the eight review
+`design-system.md`, `evidence-sourcing.md`, `prompt-vocabulary.md`) and the eight review
 personas are the shared spine of this workspace, and the skills have always cited them by
 that path.
 

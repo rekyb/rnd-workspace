@@ -47,8 +47,9 @@ Judge it on:
    actually produce evidence that answers it? Flag every mismatch. The recurring ones:
    - a causal **why** asked of purely observational capture (screenshots show what a
      screen does, never why a user left);
-   - live system behaviour asked of Mobbin stills — the C1–C5 triggers in
-     `.claude/references/mobbin-sourcing.md` are the specific case of this general rule;
+   - live system behaviour asked of gallery stills — the Chrome triggers in
+     `.claude/references/evidence-sourcing.md` are the specific case of this general rule;
+   - what shipped products do, asked of Dribbble/Behance `concept` shots;
    - **our own** product's funnel or drop-off asked of a benchmark of *other* products.
 
    A mismatch is not a reason to reject the plan. It is a reason to mark the question
@@ -67,17 +68,15 @@ Judge it on:
 6. **Risks** — paywalls, login/PII exposure, platforms that may block capture,
    thin-evidence areas. Are they anticipated?
 7. **Source justification (benchmark only).** Every platform in `## Per-platform capture plan`
-   must declare a **Source**. Mobbin is the default and needs no justification. Any platform
-   sourced from **Chrome must name a C1–C5 trigger**
-   (`.claude/references/mobbin-sourcing.md`): C1 our own product · C2 no Mobbin coverage,
-   verified by search · C3 live behaviour needed · C4 currency is the question · C5
-   Android-specific. Flag as a **must-fix**:
-   - a Chrome platform with no trigger, or a trigger that does not fit the stated research
-     question;
-   - a **C2 claim with no evidence the search was actually run** — "Mobbin probably doesn't
-     have it" is not a trigger;
-   - a Mobbin-sourced platform whose research questions require live system behaviour, which
-     is C3 and needs Chrome instead.
+   must declare a **Source** (`chrome` or `gallery`) and why
+   (`.claude/references/evidence-sourcing.md`). Chrome needs no justification beyond "opens
+   free in a browser"; the triggers C1 our own product · C3 live behaviour needed · C4
+   currency is the question make it required. Flag as a **must-fix**:
+   - a gallery platform for a product that opens free in a browser, with no reason given;
+   - a gallery platform whose research questions require live system behaviour, which
+     is C3 and needs Chrome instead;
+   - a gallery platform that relies only on Dribbble/Behance concepts for a question about
+     what shipped products do.
    Do **not** flag Chrome use that is properly justified — the goal is deliberate sourcing,
    not minimal Chrome use.
 

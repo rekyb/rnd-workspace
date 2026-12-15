@@ -1,6 +1,6 @@
 ---
 name: synth-findings
-description: Synthesize the active research into SYNTHESIS.md, using the template for its Type (add --docx for a Word copy, --visual for a reading copy with Mobbin images inlined).
+description: Synthesize the active research into SYNTHESIS.md, using the template for its Type (add --docx for a Word copy, --visual for a reading copy with gallery images inlined).
 ---
 
 The body of this skill lives in `.claude/commands/synth-findings.md`. Read that file and follow it exactly. It is the single source of truth for this workflow and the only copy kept current.

@@ -1,7 +1,7 @@
 # Design system reference
 
 The single source of truth for the token and component contract this workspace
-draws from — the role `mobbin-sourcing.md` plays for capture. `CLAUDE.md` and
+draws from — the role `evidence-sourcing.md` plays for capture. `CLAUDE.md` and
 `README.md` link here rather than restating this, so the rules can't drift out of
 sync between files.
 

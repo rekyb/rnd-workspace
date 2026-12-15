@@ -190,8 +190,8 @@ gate fails a PRD that states unevidenced claims as fact.
 9. **PII / guardrail gate.** Any capture the PRD embeds carries the same rules as the rest
    of the workspace — re-check that no un-redacted real names (including third parties on
    social/leaderboard captures), avatars, emails, account data, or un-pseudonymized
-   participants ride along. **No Mobbin reference image may be embedded** — `reference/` is
-   gitignored licensed content; cite it by URL in prose instead. Keep internal specifics
+   participants ride along. **No gallery reference image may be embedded** — `reference/` is
+   gitignored third-party content; cite it by URL in prose instead. Keep internal specifics
    (product / program / funder names, ticket IDs) out of the committed document. Never
    invent evidence to fill a gap.
 

@@ -109,8 +109,9 @@ The Principal Researcher (Mode A) will not approve a plan carrying an unmarked
 unanswerable question. Canonical mismatches to catch:
 
 - a causal *why* asked of purely observational capture;
-- live system behaviour asked of Mobbin stills (the C1–C5 triggers in
-  `mobbin-sourcing.md` are the specific case of this general rule);
+- live system behaviour asked of gallery stills (the Chrome triggers in
+  `evidence-sourcing.md` are the specific case of this general rule);
+- what shipped products do, asked of `concept` gallery shots;
 - our own product's funnel asked of a benchmark of other products.
 
 ## Vocabulary 2 — `Status` (in `SYNTHESIS.md`)

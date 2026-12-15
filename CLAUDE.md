@@ -249,7 +249,7 @@ half too. See **The design half**.
 | `/new-research <topic> [--type benchmark\|usability\|litreview]` | Creates a new dated research folder, scaffolds it **for the chosen type** (default `benchmark`), and marks it active. |
 | `/plan-usability` | *(usability studies)* Designs the `test-plan.md` instrument — tasks, moderator script, metrics — then runs a Principal Researcher methodology review before fielding. |
 | `/gather-evidence [folder]` | *(litreview studies)* Runs the `deep-research` harness over the approved `PLAN.md` (research questions + `corpus/`), then writes a verified `evidence.md` (confirmed claims with confidence + `[S#]` IDs; refuted claims quarantined) and `sources.md`. Runs only after the plan gate. |
-| `/synth-findings [--docx] [--visual]` | Reads the active research and writes `SYNTHESIS.md` using the template for its `Type` (feature write-ups for benchmark, severity-ranked findings for usability); add `--docx` for a Word copy in the study's gitignored `docx/` folder, `--visual` for a gitignored `SYNTHESIS.visual.md` with Mobbin reference images inlined for reading. |
+| `/synth-findings [--docx] [--visual]` | Reads the active research and writes `SYNTHESIS.md` using the template for its `Type` (feature write-ups for benchmark, severity-ranked findings for usability); add `--docx` for a Word copy in the study's gitignored `docx/` folder, `--visual` for a gitignored `SYNTHESIS.visual.md` with gallery reference images inlined for reading. |
 | `/review-research` | Runs a research peer-review debate over `SYNTHESIS.md` (Skeptic, Domain Expert, Evidence Auditor, moderated by the Principal Researcher) that strengthens the findings and — on approval — records a `## Peer Review` section and applies the agreed strengthenings. |
 | `/brief-feature [folder]` | Turns a synthesized study into a Canva stakeholder deck (type-aware). Drafts the slide story with you, gates it through the Principal Designer (Mode R), runs the PII check, then builds it in Canva on approval. Defaults to the active research. |
 | `/close-research` | Verifies synthesis exists, updates the `PATTERNS.md` library via the Principal Designer, marks the research closed, and removes it from the active registry (other active studies stay). |
@@ -453,26 +453,30 @@ because captures can contain personal data and the remote may be public.
 
 ## Capture standards
 
-**Choose the source first.** Mobbin is the default; Chrome requires a C1–C5 trigger recorded
-in `PLAN.md`. See `.claude/references/mobbin-sourcing.md`.
+**Choose the source first.** Each platform is `chrome` (first-party capture, preferred when
+the product opens free in a browser, required for C1/C3/C4) or `gallery` (public reference
+sites: Game UI Database, Interface In Game, store listings, Dribbble, Behance). Write the
+source and the reason into `PLAN.md`. See `.claude/references/evidence-sourcing.md`.
 
-### Mobbin-sourced platforms (default)
+### Gallery-sourced platforms
 
-1. **Search** with `mcp__claude_ai_Mobbin__search_screens` / `search_flows` /
-   `search_sections`. Platform is `ios` or `web` — there is no Android.
+1. **Search** the gallery sites (web search, the site's own search, or Claude-in-Chrome to
+   browse them). Prefer `shipped` sources (game databases, store listings, press kits);
+   use Dribbble/Behance concepts for visual direction only.
 2. **Download** the selected screens into `platforms/<platform>/reference/` with numbered,
-   descriptive names (`01-paywall.png`), and write the matching `references.md` row in the
-   same step. A file with no row is an error.
+   descriptive names (`01-profile.png`), and write the matching `references.md` row (with
+   its `shipped`/`concept` Kind) in the same step. A file with no row is an error.
 3. **Written flow (required)** — `platforms/<platform>/flow.md`, same standard as below, with
    one addition: system-response claims must be marked **inferred from screen sequence**, not
-   asserted as observed. There is no `flow.gif` for Mobbin platforms.
+   asserted as observed. There is no `flow.gif` for gallery platforms.
 4. **Notes** — `platforms/<platform>/notes.md`, the analysis.
-5. **Sources** — log every screen/flow consulted in `sources.md` with provenance `mobbin`
-   and the access date.
+5. **Sources** — log every screen consulted in `sources.md` with provenance
+   `gallery:<site>` and the access date.
 
-No redaction step is needed: Mobbin screens carry no account session and no PII.
+No redaction step is needed for public gallery pages (no account session). If a gallery
+image itself shows a real person's name, avatar or email, don't use it.
 
-### Chrome-sourced platforms (C1–C5 only)
+### Chrome-sourced platforms
 
 Unchanged from prior practice — redact before capture, screenshots, `flow.gif`, `flow.md`,
 `notes.md`, `sources.md`. The redaction rules below are mandatory whenever a logged-in
@@ -596,53 +600,31 @@ generalization beyond what the sources support; no fabricated sources or finding
   ToolSearch if deferred), used by `/brief-feature`. Free tier only — never pay for
   or upgrade Canva. Local capture PNGs/GIFs may need manual placement in a slide if
   the Canva tools can't ingest a local asset.
-- **Pattern reference:** **Mobbin** via the Mobbin MCP server (remote HTTP,
-  `https://api.mobbin.com/mcp`, OAuth; registered as a claude.ai connector alongside
-  Figma/Canva/ClickUp/Drive). Three tools: `search_screens` (UI screens),
-  `search_flows` (multi-step flows — onboarding, checkout), `search_sections`
-  (web sections — pricing, footers). Load via ToolSearch if deferred. See
-  **Mobbin in the research workflow** below for what it may and may not be used for.
-
-  **Connector-first, `.mcp.json` as fallback.** The claude.ai connector is the primary
-  registration — one OAuth, inherited by Claude Code, Desktop, and Web. Verify with
-  `claude mcp list` (expect `claude.ai Mobbin — ✔ Connected`). **If the connector is
-  unavailable** — absent from `claude mcp list`, failing its health check, or the session
-  is headless/cron where interactively-authenticated connectors don't load — fall back to
-  a project-scoped server by creating `.mcp.json` at the repo root:
-
-  ```json
-  {
-    "mcpServers": {
-      "mobbin": {
-        "type": "http",
-        "url": "https://api.mobbin.com/mcp"
-      }
-    }
-  }
-  ```
-
-  Then approve the project server when prompted and authenticate via `/mcp`. **Never run
-  both at once** — two registrations of the same URL means a duplicate server, a recurring
-  approval prompt, and a second OAuth. Delete `.mcp.json` once the connector is working
-  again. The file is intentionally not committed, so this is a local, reversible fallback.
-  Newly added connectors are not visible until Claude Code restarts; restart before
-  concluding the connector is unavailable.
+- **Pattern reference:** public gallery sites, no connector needed: Game UI Database
+  (`gameuidatabase.com`) and Interface In Game (`interfaceingame.com`) for shipped game
+  screens, Google Play / App Store listings and press kits for shipped app screens,
+  Dribbble and Behance for concept directions. Reach them with web search or
+  Claude-in-Chrome. Free viewing only — never sign up for a paid tier. See
+  **Galleries in the research workflow** below for what they may and may not be used for.
+  (The Mobbin MCP connector was the pattern reference until 2026-12-15 and is no longer
+  used; older studies still cite `mobbin.com`.)
 - Save any temporary/working files to the session scratchpad, never into a
   research folder unless it is real evidence.
 
-### Mobbin in the research workflow
+### Galleries in the research workflow
 
-**Mobbin is the default source for benchmark evidence.** Claude-in-Chrome is the exception,
-used when a C1–C5 trigger applies. The full standard — triggers, folder shapes,
-`references.md` format, evidence rules, and the IP boundary — lives in
-`.claude/references/mobbin-sourcing.md`. Read it before capturing.
+**Chrome is preferred when the product opens free in a browser; galleries cover what it
+can't** (mobile-only apps and games, paywalls) **and visual exploration.** The full
+standard — the two sources, the C1/C3/C4 triggers, the sites, shipped vs concept, folder
+shapes, `references.md` format, evidence rules, and the IP boundary — lives in
+`.claude/references/evidence-sourcing.md`. Read it before capturing.
 
 The three rules that must never be violated, restated here because they are load-bearing:
 
-- **No Mobbin image is ever committed.** The repo is public; the library is licensed
-  third-party content. Reference images live in a gitignored `reference/` folder and are
+- **No gallery image is ever committed.** The repo is public; the images are other
+  people's copyright. Reference images live in a gitignored `reference/` folder and are
   cited by URL in committed prose.
-- **No finding claims first-party observation of a Mobbin screen.** Mobbin shows a pattern
-  exists; it does not show that we watched it work.
-- **Mobbin covers `ios` and `web` only.** Android-specific questions are C5 — Chrome, a
-  device, or unanswerable.
+- **No finding claims first-party observation of a gallery screen.** A gallery shows a
+  pattern exists; it does not show that we watched it work.
+- **A concept shot is never evidence that a pattern works.** Dribbble/Behance concepts may
+  inspire a direction; findings about what products do cite `shipped` rows only.

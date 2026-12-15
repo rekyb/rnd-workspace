@@ -15,7 +15,7 @@ flowchart TD
     classDef gate fill:#374151,stroke:#f59e0b,stroke-width:2px,color:#fff;
 
     subgraph RTrack ["Track 1: Strategic R&D (research/YYYY-MM-DD-slug/)"]
-        R1["/new-research [slug]<br/>Scaffold study (Benchmark/Usability/Litreview)"] --> R2["Capture Evidence<br/>Screenshots, Flows & Notes<br/>(Mobbin default / Chrome C1-C5)"]
+        R1["/new-research [slug]<br/>Scaffold study (Benchmark/Usability/Litreview)"] --> R2["Capture Evidence<br/>Screenshots, Flows & Notes<br/>(Chrome first-party / gallery references)"]
         R2 --> R3["/synth-findings<br/>Synthesize into SYNTHESIS.md"]
         R3 --> R4["/review-research<br/>Peer Review Debate<br/>(Skeptic, Domain Expert, Auditor)"]
         R4 --> R5["/close-research<br/>Merge findings into PATTERNS.md"]
@@ -54,7 +54,7 @@ Three non-negotiable rules govern all operations in this workspace:
 
 1. 💳 **Never pay for anything:** No purchases, subscriptions, upgrades, or paid trials on benchmarked platforms. If paywalled, capture observable free flows and document the gating.
 2. 🔒 **Redact sensitive info before saving:** Scrub personal data (real names, avatars, emails, PII) in-page *before* capturing screenshots or recordings. Non-sensitive mechanics (XP, streaks, progress) remain visible.
-3. 📜 **Never republish licensed reference material:** Mobbin PNGs live in gitignored `reference/` folders and are cited by URL. They are never committed to this public repo.
+3. 📜 **Never republish third-party reference images:** gallery images (Game UI Database, store listings, Dribbble, Behance) live in gitignored `reference/` folders and are cited by URL. They are never committed to this public repo.
 
 ---
 
@@ -71,8 +71,8 @@ cd rnd-workspace
 | Tool | Used For | Notes |
 |---|---|---|
 | **Google Antigravity (`agy`)** / **Claude Code** | Workflow execution (`/new-research`, `/draft-prd`, `/design-prototype`, etc.) | Authoritative briefs: [`CLAUDE.md`](CLAUDE.md) and [`GEMINI.md`](GEMINI.md). |
-| **Mobbin** (MCP) | **Default benchmark source** for iOS & Web screens and flows. | Connector registered at `https://api.mobbin.com/mcp`. |
-| **Google Chrome** + Extension | **Fallback capture** for C1–C5 cases (internal apps, live behavior, Android). | Extension ID: `eeijfnjmjelapkebgockoeaadonbchdd`. |
+| **Google Chrome** + Extension | **First-party capture** of products that open in a browser; required for our own products, live behaviour and currency (C1/C3/C4). Also used to browse the galleries. | Extension ID: `eeijfnjmjelapkebgockoeaadonbchdd`. |
+| **Gallery sites** | **Reference screens** where Chrome can't reach: Game UI Database, Interface In Game, store listings (shipped); Dribbble, Behance (concepts). Free viewing only. | Rules in `.claude/references/evidence-sourcing.md`. |
 | **Python 3** + **Pillow** | Extracting PNG stills from flow GIFs & image manipulation. | `pip install Pillow`. |
 | **PowerShell** | Running build/export scripts & `.docx` exports. | Executed via `.claude/scripts/`. |
 | **git** + **GitHub CLI (`gh`)** | Version control & publishing evidence. | Remote: `rnd-workspace`. |

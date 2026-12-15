@@ -1,6 +1,6 @@
 <#
 .SYNOPSIS
-  Produce a visual reading copy of a research markdown file by swapping Mobbin
+  Produce a visual reading copy of a research markdown file by swapping gallery
   citation links for local reference-image embeds.
 
 .DESCRIPTION
@@ -10,7 +10,7 @@
   relative to the output file. Everything else passes through untouched.
 
   The source file is never modified. The output is gitignored (*.visual.md) because
-  it embeds licensed Mobbin library content that must not be committed.
+  it embeds third-party gallery images that must not be committed.
 
 .EXAMPLE
   powershell -File md_visualize.ps1 -Source research/2026-07-28-x/SYNTHESIS.md
