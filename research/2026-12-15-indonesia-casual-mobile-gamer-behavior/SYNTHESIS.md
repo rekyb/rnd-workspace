@@ -27,7 +27,7 @@
 | Q3 | Themes and localization associated with adoption | Partial | F2. Case examples and editorial awards only. Missing: measured effects of localization, religious content, or Ramadan/Lebaran spending. | Low |
 | Q4 | Why they play | Partial | F3. One quantified all-genre survey and one small casual-specific academic sample. Missing: a peer-reviewed motivation study of Indonesian casual players. | Medium |
 | Q5 | When, where, how long they play | Partial | F3. Daily play time, time-of-day and day-of-week are Indonesian self-report. Session length is an APAC/global vendor proxy. Missing: Indonesian casual session telemetry. | Medium |
-| Q6 | Retention benchmarks and uninstall reasons | Partial | F4. Global/APAC vendor benchmarks only. Missing: any Indonesian or SEA casual D1/D7/D30 figure, and any Indonesian uninstall-reason survey. | Low |
+| Q6 | Retention benchmarks and uninstall reasons | Partial | F4. Indonesia D1 (21%) and SEA D1/D7/D28 now exist, but only as all-genre vendor medians; genre splits are global only. Missing: any casual-specific Indonesia/SEA benchmark and any Indonesian uninstall-reason survey. | Low to Medium |
 | Q7 | Ads vs IAP, eCPM, payer conversion, spend | Partial | F5. Revenue mix (modelled), one interstitial eCPM data point, and spend brackets. Missing: rewarded/banner eCPM for Indonesia, payer conversion, ARPPU, and transaction size. | Low to Medium |
 | Q8 | Payment rails and banking access | Partial | F6. Rails are documented and the e-wallet brand split exists. Missing: a player-level split by rail, and the size of the reseller market. | Medium |
 | Q9 | Device, network, install-size, offline | Partial | F7. OS, price tier, coverage and speed are well covered. Missing: RAM/storage distribution and offline-play preference. | Medium |
@@ -82,8 +82,8 @@ Indonesia leads Southeast Asia on game downloads and ranked third worldwide on G
 
 **Designer's read.** The measured pattern is play that fills free and waiting time, with an evening and weekend peak in *when* people play. Session length is known only from an APAC vendor proxy (about 5 minutes). Whether evening and weekend sessions are also longer is a hypothesis, not a finding.
 
-## Theme 4 — Retention is the binding constraint, and Asia retains worst
-
+\1- Southeast Asia, all genres: the median game has D1 18.28%, D7 3.33% and D28 0.82% (GameAnalytics 2025, 2024 data). In Indonesia, D1 across all genres is 21% (Adjust 2026). Roughly 1 in 5 players returns the next day and under 1 in 100 is still playing at four weeks. (confidence: Med; all-genre, vendor-sourced, not market-representative; SEA proxy for the GameAnalytics figures) [S92][S210]
+- By genre (global only): hyper-casual and hybrid-casual have the highest D1 (27%); action has the longest sessions but a D1 of 19%; multiplayer games have the lowest retention overall despite the longest sessions. No source gives MOBA retention for Indonesia or SEA; MOBA's lead in the region is reach and revenue, not measured retention. (confidence: Med; global proxy, vendor-sourced) [S92][S210]
 - In GameAnalytics 2024, median D7 is 3.4 to 3.9% and top-quartile D1 is 26 to 28%. 75% of games keep under 3% at D28. Asia has the weakest retention of any region, and Android trails iOS. (confidence: Med; vendor-sourced, global and APAC proxy) [S74]
 - Adjust 2025: all-genre D1 averages 27%, and hypercasual and hybrid-casual have the highest D1. (confidence: Med; vendor-sourced, global proxy) [S75]
 - Two vendor datasets agree that D1 declined into 2024/2025 and that median D7 is single-digit. (confidence: Med) [S74][S75]
@@ -170,8 +170,7 @@ Each implication names the Structural Lever(s) it moves, per `PLAN.md`'s success
    - **Lever:** Time-to-Aha; Flow Topology.
    - **Evidence:**
      - Median D7 is single-digit and declining [S74][S75].
-     - Asia retains worst [S74].
-     - More than half of gaming apps are uninstalled within 30 days [S82].
+\1     - Indonesia's all-genre D1 is 21%, and the median SEA game keeps 0.82% of players at D28 [S92][S210].\n     - More than half of gaming apps are uninstalled within 30 days [S82].
 \1 (Low: vendor interpretation, not a user survey).
    - **Recommendation:**
      - Put the core mechanic in the player's hands in the first session, before any account, permission or download gate.
@@ -578,12 +577,12 @@ Mirrors `sources.md`.
 | S206 | DDTCNews, "PPN digital dipungut platform asing, begini skema dan syaratnya" | https://news.ddtc.co.id/berita/nasional/1811010/ppn-digital-dipungut-platform-asing-begini-skema-dan-syaratnya | found | 2026-12-15 | Tax news; search summary only. |
 | S207 | Makarim & Taira S., "Safe Zone: Indonesia Launches 2026 Game Rating System" | https://www.makarim.com/news/safe-zone-indonesia-launches-2026-game-rating-system | found | 2026-12-15 | Law-firm summary; TLS certificate error; gated — not accessed. |
 | S208 | AHP Client Update, 26 Nov 2025 (PDF) | https://www.ahp.id/clientalert/AHPClientUpdate-26November2025.pdf | found | 2026-12-15 | Law-firm client alert; compressed text not parsed; gated — not accessed. |
-| S209 | Bisnis.com, "Ada IGRS, apa urgensi PP Tunas bagi ekosistem gim dan kepastian investasi", May 2026 | https://teknologi.bisnis.com/read/20260515/101/1973879/ada-igrs-apa-urgensi-pp-tunas-bagi-ekosistem-gim-dan-kepastian-investasi | found | 2026-12-15 | Press; HTTP 403; gated — not accessed. |
+\1| S210 | Adjust, "Gaming App Insights Report 2026" (data Jan 2024–Jan 2026), 2026, PDF | https://a.storyblok.com/f/47007/x/20551740ee/gaming-app-insights-report-2026.pdf | found | 2026-12-15 | Measurement-vendor report (primary of S75). Vendor-sourced, client-base benchmark, not market-representative. Added in the 2026-12-15 retention follow-up. |
 
 ## Gaps & caveats
 
 - **Free sources only.** Sensor Tower, data.ai, Statista, Niko Partners, Appodeal tools and several vendor reports were paywalled or form-gated and were not accessed. The sub-genre ranks rest on one free Q1 2025 Sensor Tower mirror whose values are images, so the synthesis has ranks without shares.
-- **Proxy-heavy on the loop decisions.** Every session-length and retention benchmark is vendor SDK data at global or APAC level, not Indonesian casual data. These datasets are not market-representative. F3 and F4 borrow their direction, not their numbers.
+- **Proxy-heavy on the loop decisions.** Every session-length and retention benchmark is vendor SDK data. The Indonesia and SEA figures (D1 21%; SEA D1/D7/D28) cover all genres, and the genre splits are global; none is Indonesian casual data. These datasets are not market-representative. F3 and F4 borrow their direction, not their numbers.
 - **All-genre spend data.** Every Indonesian spend and payer figure covers all genres and is dominated by Mobile Legends players. Casual spend is likely lower; this is unmeasured.
 - **Modelled estimates.** The market-size, revenue and revenue-mix figures are modelled, so they are capped at Medium confidence.
 - **Online panels.** Jakpat, Rakuten and Ipsos are online panels, not probability samples. APJII is the only random-sample source, and it covers all genres.
