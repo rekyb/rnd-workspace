@@ -1,10 +1,11 @@
 # Research: SEA Casual Block-Puzzle Games — Market and Design
 
-- **Status:** Active
+- **Status:** Closed
+- **Closed:** 2026-12-16
 - **Type:** litreview
 - **Started:** 2026-12-15
 - **Researcher:** Claude (acting Senior UI/UX Designer)
-- **Coverage:** <written by /close-research from the synthesis coverage table>
+- **Coverage:** Q1,Q2,Q3,Q4,Q5,Q6,Q7,Q8,Q9,Q10,Q11 partial (Q2,Q4 endless-grid halves unanswered; deferred to a benchmark study) · Q12 unanswered (deferred to playtest, then soft launch)
 
 ## Goal
 Build an evidence base to support a **build decision**: the user's own original casual
@@ -55,3 +56,4 @@ launch constraints), per the workspace high-impact mandate.
 - 2026-12-16 — Evidence gathered (/gather-evidence): 3 harness runs, 7 researchers plus a gap-fill round of 2. sources.md holds 229 sources, all found (gated or blocked ones are labelled and never cited as support). evidence.md holds 167 verified claims, 66 refuted or weak claims, 9 declared gaps, a five-country comparison table and a single-dataset register.
 - 2026-12-16 — Synthesis written (litreview): 8 themes and 8 design implications (F1–F8); Q1–Q11 Partial, Q12 Unanswered (deferred to playtest and soft launch). The Principal Researcher QA pass (Mode B) gave Ready with flags and raised 15 flags. The author resolved 14; flag 12 (whether F6 folds into F5) is deferred to /review-research. SYNTHESIS.pdf generated.
 - 2026-12-16 — Peer review recorded (/review-research): Skeptic, then Domain Expert, then Evidence Auditor, moderated by the Principal Researcher (Mode C). Result: 8 Strengthen, 0 Unsupported; Go stands. 80 actions applied: 79 verbatim edits across SYNTHESIS.md, evidence.md and sources.md, plus a new references.md (R1–R3). F6 folded into F5 and F7 and retired as a stub. F3 and F5 recalibrated to Low. The S38 Early_Progress misreading and the S38 peer-reviewed status corrected. Applied on the user's pre-approval ("once done, ping me on discord with updated pdf"). SYNTHESIS.pdf regenerated.
+- 2026-12-16 — Research closed. Coverage line written, PATTERNS.md updated by the Principal Designer (Mode P), study removed from the active registry.
