@@ -1,10 +1,11 @@
 # Research: Indonesian Casual Mobile Gamer Usage Behavior
 
-- **Status:** Active
+- **Status:** Closed
+- **Closed:** 2026-12-15
 - **Type:** litreview
 - **Started:** 2026-12-15
 - **Researcher:** Claude (acting Senior UI/UX Designer)
-- **Coverage:** <written by /close-research from the synthesis coverage table>
+- **Coverage:** Q1,Q2,Q3,Q4,Q5,Q6,Q7,Q8,Q9,Q10 partial · Q11 unanswered (deferred to primary research: concept test, then soft launch)
 
 ## Goal
 Build an evidence-based picture of how Indonesian casual mobile gamers play, pay, and
@@ -44,3 +45,11 @@ out of scope.
 - 2026-12-15 — Synthesis written (type: litreview): 7 themes, 7 design implications (F1–F7), with a coverage table for Q1–Q11 (Q1–Q10 partial, Q11 unanswered by design). The Principal Researcher QA pass (Mode B) ran: ready-with-flags, 17 items flagged. The author resolved 16 against `evidence.md`. One remains open for `/review-research`: deciding the target age rating, and the overlap between implications.
 - 2026-12-15 — PDF export of the synthesis written to `SYNTHESIS.pdf` for preview.
 - 2026-12-15 — Retention follow-up (user question: does MOBA retain best?): added SEA all-genre D1/D7/D28 [S92], Indonesia all-genre D1 21% (new source S210), and global genre splits to evidence.md, the synthesis (Theme 4, F4, Q6 row) and the PDF. Q6 moves from Thin to Partial. No source gives MOBA retention for Indonesia or SEA.
+- 2026-12-15 — Peer review recorded via /review-research (Skeptic, Domain Expert and Evidence Auditor, moderated by the Principal Researcher in Mode C). Verdicts: 0 Robust, 7 Strengthen, 0 Unsupported; readiness Go. User approved all 40 actions, which were applied (46 text replacements):
+  - F1 restated as hybrid-casual;
+  - F6 folded into F5 as a stub;
+  - offline (F7) and the evening layer (F3) downgraded to Low;
+  - S92 source status corrected;
+  - 7 coverage rows refreshed, with no status change;
+  - references.md created (R1–R14).
+- 2026-12-15 — Research closed. Coverage: Q1–Q10 partial, Q11 unanswered (deferred by design). Design principles harvested into research/PATTERNS.md (Principal Designer, Mode P). A follow-on SEA block-puzzle study is planned as separate research.

@@ -3,18 +3,18 @@
 - **Type:** litreview
 - **Date:** 2026-12-15
 - **Goal:** evidence on how Indonesian casual mobile gamers play, pay, and what they play on, as input to four build decisions for the user's own casual game: genre/concept, session and core-loop design, monetization model, and device/tech targets.
-- **Evidence base:** `evidence.md` (verified claims only; refuted and weak claims are reproduced at the end and never used as findings) and `sources.md` (S1..S209, all `found`, accessed 2026-12-15).
+- **Evidence base:** `evidence.md` (verified claims only; refuted and weak claims are reproduced at the end and never used as findings) and `sources.md` (S1..S210, all `found`, accessed 2026-12-15). External sources used only to validate labelled rationales are in `references.md` (R1..R14).
 - **Verdict:** Go. The evidence supports structural decisions on loop topology, monetization architecture, device envelope and compliance constraints. It supports genre choice only partially, and it cannot predict how a specific concept will be received (Q11, deferred).
 
 ## TL;DR
 
 1. **Indonesia is a download market, not a revenue market.** Indonesia leads Southeast Asia on game downloads (about 41 to 45% of SEA downloads) but not on revenue. Casual sub-genres take 8 of the top 10 download slots and none of the top 4 revenue slots. Match-3 is the highest-earning casual sub-genre (#5 by IAP revenue, Q1 2025). This is a modelled estimate, Medium confidence. [S1][S2][S9][S32]
-2. **Play fills free time and peaks in the evening and at weekends.** 82% of gamers play to fill free time (all-genre). In one casual-specific sample (n=170, Semarang), 52% play while waiting. 78% play mostly between 18:00 and 00:00, and Sunday play (91%) far exceeds weekday play (52 to 54%) (all-genre, online panel). Session length is known only from an APAC vendor proxy (median about 5 minutes). [S53][S57][S76][S74]
+2. **Play fills idle time; reported play peaks in the evening and at weekends.** 82% of gamers play to fill free time (all-genre). In one casual-specific sample (n=170, Semarang, mostly aged 18 to 20), 52% play while waiting. 78% play mostly between 18:00 and 00:00, and Sunday play (91%) far exceeds weekday play (52 to 54%) (all-genre, one online-panel wave in which Mobile Legends dominates, so midcore play may drive the peak). Session length is known only from an APAC vendor proxy (median about 5 minutes). [S53][S57][S76][S74]
 
-3. **Women are over-represented among casual, puzzle and simulation players.** Two independent survey firms agree on this; it is the only strong demographic signal. [S50][S55][S53][S54]
-4. **Ads carry an estimated 55 to 70% of game revenue in markets like Indonesia, and about half of spenders spend under Rp100k.** Indonesia's best-month interstitial eCPM was about one-third of the US best month (Low confidence: one vendor network, peak to peak, different months). 52% of gamers report in-app purchases or top-up (all-genre, self-report). A pure-ads model pays only at large install volumes; a pure-IAP model meets a market where half of spenders stay under Rp100k. [S94][S106][S97][S98]
+3. **Women are over-represented among players who prefer casual, puzzle and simulation games.** Two independent survey firms agree on the direction, though they measure different constructs (stated preference for casual games vs for puzzle). It is the only strong demographic signal, and it is strong for direction only. [S50][S55][S53][S54]
+4. **Ads carry an estimated 55 to 70% of game revenue in markets like Indonesia, and about half of spenders spend under Rp100k.** Indonesia's best-month interstitial eCPM was about one-third of the US best month (Low confidence: one vendor network, peak to peak, different months). 52% of gamers report in-app purchases or top-up (all-genre, self-report). Read together, these figures argue against either pure model (researcher inference, not a sourced claim): ad yield per impression is lower here, and about half of spenders stay under Rp100k in total game spend. [S94][S106][S97][S98]
 
-5. **The device floor is low and getting older.** About 77% of mobile web traffic is Android. Most 2025 shipments were entry-level phones. Q3 2026 shipments fell 43% YoY, and in Q1 2026 buyers deferred purchases or bought used phones (that the installed base will age is an inference from this). The slowest 10% of users download at 5.69 Mbps. [S146][S147][S148][S149][S152]
+5. **The device floor is low.** About 77% of mobile web traffic is Android. More than half of Q3 2025 shipments were entry-level phones. Q3 2026 shipments fell 43% YoY, and in Q1 2026 buyers deferred purchases or bought used phones (that the installed base will age is an inference from this). The slowest 10% of users download at 5.69 Mbps. [S146][S147][S148][S149][S152]
 
 6. **Regulation shapes the loop, not just the launch checklist.** Any luck-based wager mechanic pushes a game to 18+. Cash-out makes it unclassifiable. 3+/7+ games must have no chat. Monetization changes trigger re-classification. Child-protection rules (PP Tunas) have been enforceable since 28 Mar 2026. Confirm all of this with Indonesian counsel before launch. [S168][S169][S177]
 
@@ -22,16 +22,16 @@
 
 | Q# | Question | Status | Where answered | Confidence |
 |---|---|---|---|---|
-| Q1 | Which casual sub-genres lead downloads and revenue; mix shift; competitive density | Partial | F1. Sub-genre ranks for Q1 2025 only. Missing: Indonesian revenue shares by sub-genre, a comparable 2021 to 2026 series, and word/merge/idle download data. | Medium |
-| Q2 | Who the casual player is | Partial | F1, F2. Gender split is strong. Missing: any age, region, urban/rural or income split of casual players. | Medium |
+| Q1 | Which casual sub-genres lead downloads and revenue; mix shift; competitive density | Partial | F1. Sub-genre ranks, not shares, for Q1 2025 only, from one dataset. Missing: Indonesian revenue shares by sub-genre, active-user splits by sub-genre, competitive density (local vs foreign publisher share per sub-genre), a comparable 2021 to 2026 series, and word/merge/idle download data. | Medium |
+| Q2 | Who the casual player is | Partial | F1. Gender direction is consistent across two firms (High for direction only; Med for every figure; their "casual" constructs differ). Missing: any age, region, urban/rural or income split of casual players. | Medium |
 | Q3 | Themes and localization associated with adoption | Partial | F2. Case examples and editorial awards only. Missing: measured effects of localization, religious content, or Ramadan/Lebaran spending. | Low |
-| Q4 | Why they play | Partial | F3. One quantified all-genre survey and one small casual-specific academic sample. Missing: a peer-reviewed motivation study of Indonesian casual players. | Medium |
-| Q5 | When, where, how long they play | Partial | F3. Daily play time, time-of-day and day-of-week are Indonesian self-report. Session length is an APAC/global vendor proxy. Missing: Indonesian casual session telemetry. | Medium |
-| Q6 | Retention benchmarks and uninstall reasons | Partial | F4. Indonesia D1 (21%) and SEA D1/D7/D28 now exist, but only as all-genre vendor medians; genre splits are global only. Missing: any casual-specific Indonesia/SEA benchmark and any Indonesian uninstall-reason survey. | Low to Medium |
-| Q7 | Ads vs IAP, eCPM, payer conversion, spend | Partial | F5. Revenue mix (modelled), one interstitial eCPM data point, and spend brackets. Missing: rewarded/banner eCPM for Indonesia, payer conversion, ARPPU, and transaction size. | Low to Medium |
-| Q8 | Payment rails and banking access | Partial | F6. Rails are documented and the e-wallet brand split exists. Missing: a player-level split by rail, and the size of the reseller market. | Medium |
-| Q9 | Device, network, install-size, offline | Partial | F7. OS, price tier, coverage and speed are well covered. Missing: RAM/storage distribution and offline-play preference. | Medium |
-| Q10 | Regulatory constraints | Partial | F1, F3, F5, F6 (as constraints, per the plan's success criteria). Open: no published IGRS examiner standard for paid random rewards; PP Tunas and Permen Komdigi 9/2026 texts not read; IARC-to-IGRS conversion on Google Play unconfirmed. | High for Permen 2/2024 text; Medium for PP Tunas |
+| Q4 | Why they play | Partial | F3. One quantified all-genre survey (one Jakpat 2025 online-panel wave) and one small casual-specific academic sample. Missing: a peer-reviewed motivation study of Indonesian casual players. | Medium |
+| Q5 | When, where, how long they play | Partial | F3. Daily play time, time-of-day and day-of-week are Indonesian self-report (all-genre, one online-panel wave). Session length is an APAC/global vendor proxy. Missing: Indonesian casual session telemetry. | Medium (when and why); Low (how long) |
+| Q6 | Retention benchmarks and uninstall reasons | Partial | F4. Indonesia D1 (21%, Adjust) and SEA D1/D7/D28 (GameAnalytics, read at the primary PDF; `sources.md` S92 corrected at peer review) exist only as all-genre vendor medians from two vendors; genre splits are global only. Missing: any casual-specific Indonesia/SEA benchmark and any Indonesian uninstall-reason survey. | Low to Medium |
+| Q7 | Ads vs IAP, eCPM, payer conversion, spend | Partial | F5 (headline labelled a design inference). Revenue mix (modelled), one interstitial eCPM data point, and spend brackets. Missing: rewarded/banner eCPM for Indonesia, payer conversion, ARPPU, transaction size, and ad-vs-pay attitude data after 2021 (only a 2021 vendor survey, Low). | Low to Medium |
+| Q8 | Payment rails and banking access | Partial | F5 (absorbs F6, which is kept as a pointer). Rails are documented and the e-wallet brand split exists; the unbanked share is population-level only (Theme 5). Missing: a player-level split by rail, and the size of the reseller market. | Medium |
+| Q9 | Device, network, install-size, offline | Partial | F7. OS, price tier, coverage and speed are well covered. Missing: RAM/storage distribution, offline-play preference, data-quota behaviour, and a per-GB data cost verified at source. | Medium |
+| Q10 | Regulatory constraints | Partial | F1, F3, F5 (as constraints, per the plan's success criteria; F6's payment-feature constraint now sits in F5). Open: no published IGRS examiner standard for paid random rewards; PP Tunas and Permen Komdigi 9/2026 texts not read; IARC-to-IGRS conversion on Google Play unconfirmed; whether PP Tunas applies to a game not built for children. | High for Permen 2/2024 text; Medium for PP Tunas |
 | Q11 | Reception of our specific concept | Unanswered | Deferred by design in `PLAN.md`: literature cannot predict how an unbuilt game will be received. Carried to `## Evidence gaps for primary research` (concept test, then soft-launch A/B). | n/a |
 
 ## Theme 1 — A download market with a revenue ceiling
@@ -39,26 +39,26 @@
 Indonesia leads Southeast Asia on game downloads and ranked third worldwide on Google Play game downloads in 2022, yet earns far less than its volume suggests. Casual games win the download charts. Midcore games win the money.
 
 - Indonesia held about 41% of SEA game downloads in H1 2024, and about 870M downloads (around 45% of SEA) in Q1 2025. Thailand, not Indonesia, leads SEA revenue. (confidence: Med; modelled estimate, all-genre) [S1][S32]
-- In 2022, data.ai reported 3.45B game downloads in Indonesia against US$370M consumer spend. Two independent modelled sources describe the same high-volume, low-revenue-per-download shape. (confidence: Med; modelled estimate, all-genre) [S1][S9][S32]
+- In 2022, data.ai reported 3.45B game downloads in Indonesia against US$370M consumer spend. Two modelled sources describe the same high-volume, low-revenue-per-download shape; they were independent for the 2022 figure, though data.ai is now part of Sensor Tower. (confidence: Med; modelled estimate, all-genre) [S1][S9][S32]
 - Store IAP revenue reached US$436M in 2025 (+4.3%) while downloads fell 7.9% to 3.02B. This excludes ads and web top-up, so it understates total spend. (confidence: Med; modelled estimate, store IAP only) [S95][S32]
-- Q1 2025, Indonesia: 8 of the top 10 download sub-genres are casual. They are led by Simulator (#1), Platformer/Runner and Other Arcade. Puzzle|Block grew 194% QoQ, driven by *Block Blast!*. (confidence: Med; modelled estimate, one dataset) [S2][S3]
+- Q1 2025, Indonesia: 8 of the top 10 download sub-genres are casual, by the researcher's classification of Sensor Tower's sub-genres (Driving/Flight, Sandbox and Customization counted as casual; Sensor Tower itself reads the list as "strong appetite for fresh casual titles"). They are led by Simulator (#1), Platformer/Runner and Other Arcade. Puzzle|Block grew 194% QoQ, driven by *Block Blast!*. (confidence: Med; modelled estimate, one dataset) [S2][S3]
 - Q1 2025, Indonesia: the top 4 revenue sub-genres are MOBA, 4X, realistic sports and battle royale. The casual sub-genres in the revenue top 10 are match-3 (#5), sandbox sim (#7), virtual casino (#8) and tycoon/crafting (#9). (confidence: Med; modelled estimate, gross IAP) [S2][S3]
 - *Block Blast!* was #1 by downloads in Indonesia for full-year 2025 (single press source citing Sensor Tower). Higgs Games Island (domino/gaple) and Candy Crush Saga are the only casual or casino titles in the Q1 2025 revenue top 10. (confidence: Med) [S25][S2]
 - Hyper- and hybrid-casual titles lead SEA download charts in Q1 2025 (chart composition, SEA proxy). (confidence: Med) [S2][S3]
-- Indonesian developers hold a single-digit share of the domestic market (2.5 to 5% in 2025 to 2026 statements). No method is stated and the figures conflict, but the direction is consistent across independent speakers. (confidence: Low; all-genre, all-platform) [S10][S11][S12][S16][S17]
+- Indonesian developers hold a single-digit share of the domestic market (about 0.5 to 5% in 2025 to 2026 statements; the figures conflict). No method is stated and the figures conflict, but the direction is consistent across independent speakers. (confidence: Low; all-genre, all-platform) [S10][S11][S12][S16][S17]
 
-**Designer's read.** Casual games already win installs here; the open question is whether a casual game can earn. Match-3 is the only casual sub-genre in the IAP top five, and Simulation|Sandbox is the only casual sub-genre in both the download and the revenue top 10. Tycoon/crafting earns (#9 by revenue) but has no Indonesian download signal, and block puzzle shows download growth with no revenue signal. No source here explains why match-3 earns; the common industry reading (its long level progression gives IAP something to sell into) is an inference this study did not verify.
+**Designer's read.** Casual games already win installs here; the open question is whether a casual game can earn. Match-3 is the only casual sub-genre in the IAP top five, and Simulation|Sandbox is the only casual sub-genre in both the download and the revenue top 10. These are ranks, not shares, from one quarter of one dataset, and a rank may reflect a single incumbent title: Candy Crush Saga is the only match-3 title in the Q1 2025 game revenue top 10. Roblox is #4 by downloads and #6 by revenue, and the study did not record its Sensor Tower sub-genre. If it is Simulation|Sandbox, the Sandbox overlap describes Roblox rather than an open casual opportunity. That is an open check. Tycoon/crafting earns (#9 by revenue) but has no Indonesian download signal, and block puzzle shows download growth with no revenue signal. No source here explains why match-3 earns; the common industry reading (its long level progression gives IAP something to sell into) is an inference this study did not verify.
 
 ## Theme 2 — Who plays, and the local-life theme pattern
 
 - A minority of Indonesian internet users play online games: 24.27% in 2025 and 28.3% in 2026 (APJII, n=8,700, random sampling). (confidence: High for direction; Med for each figure) [S47][S48][S45]
-- 93 to 96% of gamers play on a phone (multi-answer item: 28% also play on PC/laptop, 16% on console). (confidence: High; online panels) [S49][S50]
+- 93 to 96% of gamers play on a phone (multi-answer item: 28% also play on PC/laptop, 16% on console); a second firm found 69% prefer a smartphone (Jan 2022). (confidence: High; Jakpat online panels, plus Vero × Decision Lab, pandemic-period, thin method) [S49][S50][S51]
 
 - Women are over-represented in casual, puzzle and simulation play, and men in MOBA. Supporting figures:
   - Rakuten Insight 2022: 32% of women vs 8% of men prefer casual games.
   - Jakpat 2025: 69% of women prefer puzzle; Mobile Legends is played by 65% of men vs 34% of women.
 
-  (confidence: High; two independent firms; online panels) [S50][S55][S53][S54]
+  (confidence: High for direction only; Med for every figure; two independent firms whose constructs differ, stated preference for casual games vs for puzzle; online panels) [S50][S55][S53][S54]
 - No free Indonesian source splits casual players by age, region or income. (confidence: Med, absence finding) [S47][S48][S50][S53][S56]
 - Local, everyday-life settings recur among Indonesian download drivers and award winners:
   - *Ojol The Game*, an ojek-online driver simulation, went viral in 2024.
@@ -67,6 +67,7 @@ Indonesia leads Southeast Asia on game downloads and ranked third worldwide on G
   - The 2026 winner is a satay-selling time-management game.
 
   (confidence: Med; association, not causation; editorial awards are not adoption metrics) [S18][S19][S2][S26][S28]
+- Against the pattern: none of the Q1 2025 top 10 games by downloads is local-themed [S2]; local developers hold about 0.5 to 5% of the market (Theme 1); Best Made in Indonesia is limited to Indonesian developers and so selects on local themes; and no source counts local-themed games that failed. (confidence: Med for the chart composition; the selection effect is a researcher reading)
 - Higgs Domino's adoption is linked in trade press to familiar local card rules that need no learning. (confidence: Low; one article, no data) [S20]
 
 **Designer's read.** The "local life" pattern is a mental-model play. A satay queue, an ojol route and a tenun pattern are schemas the player already holds, so the game spends less of its first session teaching what things are. The evidence shows these games exist and get noticed. It does not show that the theme caused adoption. Treat it as a hypothesis worth a concept test, not a law.
@@ -74,21 +75,23 @@ Indonesia leads Southeast Asia on game downloads and ranked third worldwide on G
 ## Theme 3 — Interruptible play: short sessions, evening and weekend peaks
 
 - People play to fill free time (82%) and for entertainment (82%), then stress relief (60%). Socialising (21%) and earning money (20%) are minority motives. (confidence: Med; all-genre, single survey) [S53]
-- Among adult casual players in Semarang, 52% play while waiting and 27% in free time. They prefer lightweight, uncomplicated, quick games. The direction matches Jakpat's "fill free time". (confidence: High for direction; Med for exact figures; n=170 convenience sample) [S57][S53]
-- 78% play mostly between 18:00 and 00:00. Play on Sunday (91%) and Saturday (83%) far exceeds Monday to Thursday (52 to 54%). (confidence: Med; all-genre, self-report, online panel) [S76]
+- Among casual players in Semarang (n=170, mostly aged 18 to 20, convenience sample), 52% play while waiting, 27% in free time and 7% before bed. They prefer lightweight, uncomplicated, quick games. This agrees with Jakpat's all-genre "fill free time" only on the broad construct that play fills idle time; the two survey items differ. (confidence: High for the broad direction; Med for "while waiting" specifically, which is single-source, and for the exact figures) [S57][S53]
+- 78% play mostly between 18:00 and 00:00. Play on Sunday (91%) and Saturday (83%) far exceeds Monday to Thursday (52 to 54%). The panel is the Jakpat 2025 wave in which Mobile Legends is played by 52% of gamers, so evening squad play in midcore games may drive the peak. On context it is in tension with the casual sample's waiting-time play above. (confidence: Med; all-genre, self-report, online panel) [S76]
 
 - Daily online-game time among players in 2025: 1 to 2 h 34.91%, 2 to 3 h 30.30%. From 2024 the >4 h band fell from 13.52% to 8.05%. (confidence: Med; all-genre, any device, APJII random sample) [S47]
 - APAC/global proxy: the median game session is about 5 min in Asia, at about 4 sessions a day and 21 to 22 min per game per day. (confidence: Med; vendor-sourced, not market-representative) [S74]
+- Adjust gives an APAC *average* session of 33.14 min in 2025. Its base (top 5,000 apps, average not median) is likely midcore-skewed, so it is set aside as a casual benchmark. (confidence: Low; vendor-sourced, APAC proxy, all-genre) [S75]
 
 **Designer's read.** The measured pattern is play that fills free and waiting time, with an evening and weekend peak in *when* people play. Session length is known only from an APAC vendor proxy (about 5 minutes). Whether evening and weekend sessions are also longer is a hypothesis, not a finding.
 
-## Theme 4 — Retention is the binding constraint, and Asia retains worst
+## Theme 4 — Retention is low everywhere, and lowest in Asia
 
-- Southeast Asia, all genres: the median game has D1 18.28%, D7 3.33% and D28 0.82% (GameAnalytics 2025, 2024 data). In Indonesia, D1 across all genres is 21% (Adjust 2026). Roughly 1 in 5 players returns the next day and under 1 in 100 is still playing at four weeks. (confidence: Med; all-genre, vendor-sourced, not market-representative; SEA proxy for the GameAnalytics figures) [S92][S210]
-- By genre (global only): hyper-casual and hybrid-casual have the highest D1 (27%); action has the longest sessions but a D1 of 19%; multiplayer games have the lowest retention overall despite the longest sessions. No source gives MOBA retention for Indonesia or SEA; MOBA's lead in the region is reach and revenue, not measured retention. (confidence: Med; global proxy, vendor-sourced) [S92][S210]
+- Southeast Asia, all genres: the median game has D1 18.28%, D7 3.33% and D28 0.82% (GameAnalytics 2025, 2024 data). Under 1 in 100 players of the median SEA game is still playing at four weeks. (confidence: Med; SEA proxy, all-genre, vendor-sourced, not market-representative) [S92]
+- Indonesia, all genres: D1 is 21% in Adjust's 2026 report (data Jan 2024 to Jan 2026). This is a different vendor and client base from the GameAnalytics figures, not the same cohort. (confidence: Med; all-genre, vendor-sourced, not market-representative) [S210]
+- By genre (global only): hyper-casual and hybrid-casual have the highest D1 in Adjust's data (27%, the same as Adjust's rounded all-genre average, so only the ordering is usable); action has the longest sessions but a D1 of 19%; multiplayer games have the lowest retention overall despite the longest sessions. No source gives MOBA retention for Indonesia or SEA; MOBA's lead in the region is reach and revenue, not measured retention. (confidence: Med; global proxy, vendor-sourced) [S92][S210]
 - In GameAnalytics 2024, median D7 is 3.4 to 3.9% and top-quartile D1 is 26 to 28%. 75% of games keep under 3% at D28. Asia has the weakest retention of any region, and Android trails iOS. (confidence: Med; vendor-sourced, global and APAC proxy) [S74]
-- Adjust 2025: all-genre D1 averages 27%, and hypercasual and hybrid-casual have the highest D1. (confidence: Med; vendor-sourced, global proxy) [S75]
-- Two vendor datasets agree that D1 declined into 2024/2025 and that median D7 is single-digit. (confidence: Med) [S74][S75]
+- Adjust (2025 data): all-genre D1 averages 27%, and hypercasual and hybrid-casual have the highest D1, also reported as 27%. Both figures appear in the primary report, so the genre lead over the average is within rounding. (confidence: Med; vendor-sourced, global proxy) [S75][S210]
+- Two vendor datasets agree that D1 declined into 2024/2025 and that median D7 is single-digit. Both are SDK client bases whose mix changes year to year, which may account for part of the decline. (confidence: Med) [S74][S75]
 - More than half of gaming apps are uninstalled within 30 days (Android, global). AppsFlyer attributes this partly to ads that promise more than the game delivers and to storage limits, but this is vendor interpretation, not a user survey. (confidence: Med for the rate; Low for the reasons) [S82]
 - Board, card, puzzle and casino genres retain best over the medium and long term. (confidence: Med; vendor-sourced, global proxy) [S74]
 
@@ -142,40 +145,54 @@ All items below are a literature summary, not legal advice. Confirm each with In
 
 Each implication names the Structural Lever(s) it moves, per `PLAN.md`'s success criteria. Regulatory findings (Q10) appear as constraints inside implications, never as standalone items.
 
-1. **F1 — Genre architecture: a puzzle or light-simulation core with a progression spine, not a one-mechanic hyper-casual or a casino game.**
+1. **F1 — Genre architecture: a hybrid-casual game, meaning an instant puzzle or light-simulation core with a progression or meta layer; not a pure ad-funded hyper-casual business, and not a casino game.**
    - **Lever:** Core Interaction Paradigm; Cognitive Load.
-   - **Evidence:** Casual sub-genres win downloads (8 of the top 10 in Q1 2025), but only match-3, sandbox sim, virtual casino and tycoon reach the revenue top 10 [S2][S3]. Puzzle, board and card retain best over the medium term (global proxy) [S74]. The audience skews female for puzzle and simulation [S50][S55][S53].
-   - **Recommendation:** choose a core mechanic from block or match puzzle or sandbox-style light simulation, the casual sub-genres with a download or revenue rank in Q1 2025. Wrapping it in a long progression structure (levels, a meta-layer to build or decorate) that IAP can be sold into is a hypothesis, inferred from match-3's revenue rank, not a finding; test it in soft launch.
+   - **Evidence:**
+     - Casual sub-genres take 8 of the top 10 download slots in Q1 2025 (researcher's classification of Sensor Tower's sub-genres). Only match-3, sandbox sim, virtual casino and tycoon reach the revenue top 10, ranked by gross IAP [S2][S3]. These are ranks, not shares, from one dataset for one quarter, and a rank may reflect one incumbent title (Candy Crush Saga for match-3; *Block Blast!* for block-puzzle download growth). Roblox's sub-genre is an open check (Theme 1).
+     - Puzzle, board and card retain best over the medium term (global proxy) [S74].
+     - Hyper- and hybrid-casual titles lead SEA download charts (Q1 2025, SEA proxy) [S2][S3]. Adjust ranks them highest on D1 globally, at 27%, which equals its rounded all-genre average, so only the ordering is usable [S210].
+     - Hybrid monetization (IAP plus ads) in Asia rose from about 8% of gaming apps in 2023 to about 26 to 27% in Q1 2025 (Low; APAC proxy, vendor-sourced, snippet-only) [S30][S31].
+     - Women are over-represented among players who prefer puzzle and simulation (direction only; constructs differ) [S50][S55][S53].
+   - **Recommendation:**
+     - Choose a core mechanic from block or match puzzle or sandbox-style light simulation, the casual sub-genres with a download or revenue rank in Q1 2025.
+     - Wrap it in a progression or meta layer (levels, a meta-layer to build or decorate) that IAP can be sold into. This is a hypothesis inferred from match-3's revenue rank, not a finding; test it in soft launch.
+     - Do not build a pure ad-funded hyper-casual business. This is a design inference, not an `evidence.md` claim. The gross-IAP ranks above cannot judge an ad-funded genre in a market where ads carry an estimated 55 to 70% of revenue [S94], so they are not the argument. The argument is that the pure hyper-casual model depends on a paid-UA testing pipeline a solo developer does not have, and that ad yield here is lower than in the markets where that model was built (interstitial eCPM about one-third of the US, Low) [S106]. External global-proxy industry sources report hyper-casual's commercial decline and the shift to hybrid-casual [ref: R6, R7, R8, see references.md]. UA and CPI are outside this study's scope, so the clause stays Low.
+     - Puzzle is the most contested hybrid-casual segment globally [ref: R6, R9, see references.md], and competitive density in Indonesia is unmeasured (Q1). Differentiation (F2) is what makes the segment enterable.
    - **Constraint (Q10):** rule out domino/gaple/casino formats despite their revenue rank. Any chance-wager mechanic forces 18+ [S168]. Transferable chips are the exact mechanic that got Higgs Domino removed from the stores [S189][S190]. Confirm with Indonesian counsel before launch.
-   - **Confidence:** Medium. Sub-genre ranks come from one modelled dataset for one quarter.
+   - **Confidence:** split. Medium for the puzzle or light-sim core (one modelled dataset, one quarter). High for the casino and wager exclusion as a constraint (Permen 2/2024 text). Low for the pure hyper-casual exclusion and for the progression layer, both inferences.
 
-2. **F2 — Mental-model transfer: set the proven mechanic inside an everyday Indonesian schema.**
-   - **Lever:** Cognitive Load & Mental Models; Time-to-Aha.
-   - **Evidence:** *Ojol The Game* went viral in 2024 [S18][S19]; *Bus Simulator Indonesia* was on Indonesia's download-growth chart in Q1 2025 [S2]; the tenun match-3 and the satay time-manager won Google Play's Best Made in Indonesia in 2025 and 2026 [S26][S28]. Higgs Domino's appeal is linked to rules players already know [S20] (Low).
-   - **Recommendation:** treat the theme as an onboarding device. A familiar setting (street food stall, ojol route, warung, market) lets players predict what objects do before the tutorial says so. Keep the mechanic global-proven and the skin local.
+2. **F2 — Mental-model transfer: set the proven mechanic inside an everyday Indonesian schema (a hypothesis to concept-test).**
+   - **Lever:** Cognitive Load & Mental Models, for simulation and time-management cores. F4 owns the onboarding sequence (order, gates, first reward); F2 owns the content of the world the player onboards into.
+   - **Evidence:** *Ojol The Game* went viral in 2024 [S18][S19]; *Bus Simulator Indonesia* was on Indonesia's download-growth chart in Q1 2025 [S2]; the tenun match-3 and the satay time-manager won Google Play's Best Made in Indonesia in 2025 and 2026 [S26][S28]. Higgs Domino's appeal is linked to rules players already know [S20] (Low). Against this: none of the Q1 2025 top 10 games by downloads is local-themed [S2]; local developers hold about 0.5 to 5% of the domestic market [S10][S11][S12][S16][S17]; the award is limited to Indonesian developers and so selects on local themes; and no source counts local-themed games that failed. External media research on cultural and genre proximity describes the same "shared genre structure, local content" preference, measured as appeal and selection, not comprehension [ref: R5, see references.md].
+   - **Recommendation:**
+     - Keep the mechanic global-proven and the skin local.
+     - For a simulation or time-management core, a familiar setting (street food stall, ojol route, warung, market) may let players predict what objects do before the tutorial says so. This is an untested hypothesis. For abstract cores (match-3, block puzzle) the theme is unlikely to change rule comprehension, so there it works as appeal, not onboarding.
+     - Concept-test the local skin against a neutral skin, with a pass/fail threshold fixed in the test plan before fielding, and sample outside Java, since proximity effects differ by region and class within a nation [ref: R5].
+     - Possible side benefit (researcher inference): a local theme may make editorial featuring such as Best Made in Indonesia more reachable, an acquisition channel that costs no UA money.
    - **Confidence:** Low. The evidence is cases and editorial picks, not measured effects. It is the first thing to concept-test (see Evidence gaps).
 
-3. **F3 — Interruptible micro-session loop, with optional depth timed to the evening and weekend peaks.**
+3. **F3 — Interruptible micro-session loop, with an optional, systemic depth layer defaulted to the evening and weekend windows.**
    - **Lever:** Flow Topology; Time-to-Aha.
    - **Evidence:**
-     - 82% of gamers play to fill free time (all-genre) [S53]; in one casual sample, 52% play while waiting [S57].
+     - 82% of gamers play to fill free time (all-genre, one Jakpat 2025 online-panel wave) [S53]. In one casual sample (n=170, one city, mostly aged 18 to 20, convenience), 52% play while waiting and 7% before bed [S57].
      - Players prefer quick, lightweight games [S57].
-     - Median sessions in Asia are about 5 min (proxy) [S74].
-     - 78% play mostly from 18:00 to 00:00, and weekend play is far above weekday play [S76].
+     - Median sessions in Asia are about 5 min (GameAnalytics proxy) [S74]. Adjust's APAC average of 33.14 min is set aside: it averages the top 5,000 apps and is likely midcore-skewed (Low) [S75].
+     - 78% play mostly from 18:00 to 00:00, and weekend play is far above weekday play [S76]. This is all-genre data from the same Jakpat wave, in which Mobile Legends is played by 52%, so midcore squad play may drive it. On context it is in tension with the casual sample's waiting-time play.
    - **Recommendation:**
      - Make the atomic unit (one level or one order cycle) completable inside a few minutes.
      - Persist state on every action so an interruption costs nothing.
-     - Add a longer, optional layer (events, a meta build, a weekly challenge) that pays off in evening and weekend sessions. Whether evening and weekend sessions are longer is not measured (S76 shows when people play, not for how long); treat this layer as a hypothesis for soft-launch telemetry.
-     - Schedule live events for the evening window and for weekends.
-   - **Constraint (Q10):** if social features are added, a 3+/7+ rating forbids chat, and 13+/15+ requires filtered chat [S168]. PP Tunas reportedly requires chat closed for under-16s [S177]. Prefer non-chat social mechanics such as asynchronous gifting or leaderboards. Re-confirm leaderboards with counsel.
-   - **Confidence:** Medium for time-of-day and context; Low for session length (proxy only).
+     - Add a longer, optional depth layer (a meta build, a weekly challenge). Make it systemic, generated from existing content, rather than authored live-ops that a solo developer would have to staff at peak hours (researcher inference). Keep it optional and never a gate.
+     - Default any timed content to the evening and weekend windows in which Indonesian phone gamers of all genres report playing. This is a reach default, not a finding about casual players; replace it with soft-launch telemetry. Whether evening and weekend sessions are longer is not measured.
+     - Prefer low-punishment failure states. Stress relief is a reported motive (60%, all-genre) [S53], and fail-walls placed to sell continues work against it (researcher inference; see F5). External research on casual play and stress points the same way [ref: R2, R13, see references.md; supportive only].
+   - **Constraint (Q10):** if social features are added, a 3+/7+ rating forbids chat, and 13+/15+ requires filtered chat [S168]. PP Tunas reportedly requires chat closed for under-16s [S177]. Prefer non-chat social mechanics such as asynchronous gifting or leaderboards. Re-confirm leaderboards with counsel. If children are likely users, the reported PP Tunas ban on nudge techniques (Med; PP text not read) [S169][S178][S199] applies to how the depth layer and timed content are prompted.
+   - **Confidence:** Medium for the micro-session core and the idle-time context. Low for session length (proxy only). Low for the evening and weekend depth layer and the timing of timed content.
 
-4. **F4 — Front-loaded first-session value, because retention is low and falling.**
+4. **F4 — Front-loaded first-session value, judged at soft launch against a regional retention benchmark.**
    - **Lever:** Time-to-Aha; Flow Topology.
    - **Evidence:**
-     - Median D7 is single-digit and declining [S74][S75].
+     - Median D7 is single-digit and declined into 2024/2025 in two vendor datasets [S74][S75]. Vendor client-base mix changes year to year and may drive part of that decline.
      - Asia retains worst [S74].
-     - Indonesia's all-genre D1 is 21%, and the median SEA game keeps 0.82% of players at D28 [S92][S210].
+     - GameAnalytics puts the median SEA game at D1 18.28%, D7 3.33% and D28 0.82% (all-genre) [S92]. Separately, Adjust puts Indonesia's all-genre D1 at 21% [S210]. These come from different vendors and are not one cohort.
      - More than half of gaming apps are uninstalled within 30 days [S82].
      - Vendor reading links day-1 uninstalls to a gap between the ad's promise and the game [S82] (Low: vendor interpretation, not a user survey).
    - **Recommendation:**
@@ -183,54 +200,46 @@ Each implication names the Structural Lever(s) it moves, per `PLAN.md`'s success
      - Make the first reward land inside the first session.
      - Make the store and ad creative show the actual core loop.
      - Defer asset downloads that are not needed for the first session (see F7).
-   - **Confidence:** Low to Medium. Benchmarks are global/APAC vendor proxies, not Indonesian casual data.
+     - These four are standard practice in any market, and none was tested by these sources. What the Indonesian and SEA evidence adds is the gate: at soft launch, judge the loop on D7 as the decision metric, with D1 as a floor, against the SEA median D7 of 3.33% and the Indonesia all-genre D1 of 21%. External retention-prediction research finds that first-session data predicts later retention poorly and first-week data far better [ref: R10, see references.md; single-title study].
+   - **Confidence:** Low to Medium. Benchmarks are all-genre vendor data and global or APAC proxies, not Indonesian casual data.
 
-5. **F5 — Hybrid monetization architecture: rewarded ads as an opt-in loop node, small-ticket IAP on top, and a fixed model at launch.**
-   - **Lever:** Flow Topology (where ads and IAP sit in the loop); Core Interaction Paradigm (opt-in rewarded vs forced interstitial).
+5. **F5 — Monetization architecture fixed before classification: no paid randomness, rewarded ads as opt-in nodes that add value, and an IAP price ladder set from soft-launch data (design inference).**
+   - **Lever:** Flow Topology (where ads and IAP sit in the loop, and the purchase path from intent to entitlement); Core Interaction Paradigm (opt-in rewarded vs forced interstitial).
+   - **Status of the headline:** a design inference from S94, S97 and S106. `evidence.md` quarantines "A hybrid model ... is the default for a casual game in Indonesia" as inference, not evidence, and that ruling stands for the market claim. The hybrid direction is consistent with in-corpus APAC data (Low) [S30][S31] and with external global industry data [ref: R6, R7, R8, see references.md]. Neither raises the confidence.
    - **Evidence:**
-     - Ads deliver an estimated 55 to 70% of revenue in markets like Indonesia [S94].
-     - eCPM is about one-third of the US (interstitial, one vendor) [S106].
+     - Ads deliver an estimated 55 to 70% of revenue in markets like Indonesia (modelled, market group) [S94].
+     - Indonesia's best-month interstitial eCPM was about one-third of the US best month (Low: one vendor network, peak to peak, different months) [S106].
      - Rewarded is the highest-paying format in global and APAC vendor data (no Indonesian format-level data) [S104][S103].
-     - About half of spenders spend under Rp100k [S97][S98].
-     - IAP-led hybrid-casual out-earns ad-dominated titles globally [S94].
-     - A 2021 vendor survey says most Indonesian players prefer watching ads to paying [S96] (Low).
+     - 52% of gamers report in-app purchases or top-up, and about half of spenders are under Rp100k in total game spend, which includes non-IAP items (all-genre, self-report, one Jakpat 2025 wave in which Mobile Legends is played by 52%) [S97][S98]. No transaction-size data exists.
+     - The same source that puts ads at 55 to 70% also reports that IAP-led hybrid-casual titles out-earn ad-dominated ones globally, and that major studios are testing ads in markets with fewer payers [S94]. The evidence cuts both ways.
+     - A 2021 vendor survey says most Indonesian players prefer watching ads to paying [S96] (Low; pandemic-period; no ad-vs-pay attitude data after 2021).
+     - Absorbed from F6: Google Play in Indonesia already carries e-wallets, carrier billing and minimarket gift cards [S134][S135]. Telkomsel carrier billing adds about 31% to the item price in its worked example [S126]; part of that is PMSE and VAT, which may apply on any rail (inference from [S204][S205][S206]).
    - **Recommendation:**
-     - Design rewarded-ad placements as player-chosen loop nodes: continue, double reward, extra move.
+     - Sell progression and convenience, not chance: no paid random rewards and no transferable currency.
+     - Design rewarded-ad placements as player-chosen loop nodes that add value (double reward, bonus content, an extra move). Avoid rescue-type nodes that sell an exit from engineered failure: they work against the stress-relief motive (F3), and they may count as a nudge under PP Tunas if children are likely users.
      - Keep forced interstitials rare and away from the first session (F4).
-     - Price IAP in sachet tiers that sit inside the under-Rp100k bracket where about half of spenders sit.
-     - Sell progression and convenience, not chance.
-   - **Constraint (Q10):** paid random rewards are a grey zone with no published examiner standard. Luck or wager play that uses money or tradable assets *and* offers cash-out makes the game unclassifiable [S168]; transferable currency with a real-money resale market is the mechanic behind the Higgs Domino removal [S189][S190]. Every change to monetization, ads or payment features triggers re-classification [S168], so settle the model before wide launch and batch later monetization changes into planned re-classifications. The cost of a re-classification is not measured, and whether a soft launch in Indonesia itself needs classification should be confirmed with counsel. Reported PP Tunas rules on parental consent for under-17 transactions and on personalised ads [S178][S179] point the same way: if the target rating includes children, use contextual ads and gate purchases. Confirm with Indonesian counsel before launch.
-   - **Confidence:** Low to Medium. eCPM and spend figures are vendor or all-genre, and there is no Indonesian payer-conversion data.
+     - Offer IAP on a price ladder: low entry tiers for conversion and at least one high-value tier (a bundle or pass) for a concentrated payer tail. Set the tier prices from soft-launch purchase data, net of rail fees and tax. The high tier rests on one external vendor figure for SEA payer concentration [ref: R7, see references.md], so it is a labelled rationale, not a finding.
+     - Absorbed from F6: sell through Google Play billing, which exposes the local rails, and never make a card the only route to purchase.
+   - **Constraint (Q10):** paid random rewards are a grey zone with no published examiner standard. Luck or wager play that uses money or tradable assets *and* offers cash-out makes the game unclassifiable [S168]; transferable currency with a real-money resale market is the mechanic behind the Higgs Domino removal [S189][S190]. Every change to monetization, ads or payment features triggers re-classification [S168], so settle the model before wide launch and batch later monetization changes into planned re-classifications. The cost of a re-classification is not measured, and whether a soft launch in Indonesia itself needs classification should be confirmed with counsel. Reported PP Tunas rules on parental consent for under-17 transactions and on personalised ads [S178][S179] point the same way: if the target rating includes children, use contextual ads and gate purchases. External loot-box research and the global regulatory direction support avoiding paid randomness [ref: R11, R12, see references.md]. Confirm with Indonesian counsel before launch.
+   - **Confidence:** Low to Medium for the revenue mix and pricing: eCPM and spend figures are vendor or all-genre, and there is no Indonesian payer-conversion or transaction-size data. The Q10 constraint keeps its Theme 7 labels: High for the cash-out test and the re-classification trigger (Permen 2/2024 text); Med for how examiners treat paid randomness and for the Higgs precedent.
 
-6. **F6 — Purchase-path topology built on local rails, priced for rail costs.**
-   - **Lever:** Flow Topology (the purchase path from intent to entitlement).
-   - **Evidence:**
-     - About 44% of adults have no financial or mobile-money account (population-level) [S137][S138].
-     - Google Play in Indonesia already carries e-wallets, carrier billing and minimarket gift cards [S134][S135].
-     - Telkomsel carrier billing adds about 31% to the item price in its worked example, part of which is PMSE and VAT that may apply on any rail [S126].
-     - Payment vendors describe e-wallets as the main rail for game spend [S99][S123][S124][S125] (Med, vendor-sourced); Ipsos shows which e-wallet brands are used for top-up [S122].
-   - **Recommendation:**
-     - Never make a card the only route to purchase.
-     - Rely on Google Play billing, which exposes the local rails, rather than building a card checkout.
-     - Set IAP price points so that the carrier rail's fee uplift still lands inside the spend brackets players occupy (F5).
-   - **Constraint (Q10):** the self-assessment form discloses payment features, and changing them triggers re-classification [S168].
-   - **Confidence:** Medium for the rails; Low for player-level rail shares, which are not measured.
+6. **F6 — Purchase-path topology on local rails (folded into F5).** Peer review (2026-12-15) found the content grounded (rails Med) but of low standalone leverage for a Google-Play-only build, where Play billing exposing the local rails is the platform default. Its decision-bearing content (rail fees and tax compress net revenue per tier; never card-only) now sits in F5's evidence and recommendation. Lever: Flow Topology, through F5. The ID is kept, not retired: a PRD disposes of F6 as `Adopted` through F5's slice, or as `Rejected`. The unbanked share (about 44% of adults, population-level) stays in Theme 5. Selling currency off-store is recorded as a deferred decision in `## Gaps & caveats`, not as a finding.
 
-7. **F7 — Low-end, small-first-download, offline-tolerant technical architecture.**
-   - **Lever:** Time-to-Aha (download size and first-load time before first value); Flow Topology (offline and reconnect state transitions).
+7. **F7 — Low-end, small-first-download, interruption-tolerant technical architecture.**
+   - **Lever:** Time-to-Aha (download size and first-load time before first value); Flow Topology (interruption and reconnect state transitions).
    - **Evidence:**
-     - More than half of 2025 shipments were entry-level [S147][S148].
-     - Q3 2026 shipments fell 43% YoY, and in Q1 2026 buyers deferred purchases or bought used phones [S148][S149]. That the installed base will age is an inference from this, not a measured fact.
-     - The 10th-percentile download speed is 5.69 Mbps [S152].
-     - Each +6 MB correlated with −1% install conversion, and size matters more in emerging markets (global proxy) [S160][S161].
+     - More than half of Q3 2025 shipments were entry-level [S147][S148].
+     - Q3 2026 shipments fell 43% YoY, the sub-US$150 share fell from 55% to 23 to 24%, and in Q1 2026 buyers deferred purchases or bought used phones [S148][S149]. New shipments are moving up in price, so the low floor rests on the existing entry-level base staying in use. That the installed base will age is an inference from this, not a measured fact.
+     - The 10th-percentile download speed is 5.69 Mbps, while 4G availability exceeds 90% on every major island group [S152][S153][S154]. This supports a small first download; it does not show that players are offline.
+     - Each +6 MB correlated with −1% install conversion, and size matters more in emerging markets (global proxy, 2017, correlation only; one developer case study found a far smaller effect) [S160][S161][S162].
    - **Recommendation:**
-     - Budget performance for an older entry-level Android phone.
+     - Budget performance and memory for an entry-tier Android phone, with the RAM and memory target set from soft-launch device analytics, since no RAM or storage distribution exists. External platform guidance treats memory as a first-class constraint at that tier [ref: R14, see references.md].
      - Keep the base install small, and stage non-essential assets via Play Asset Delivery (fast-follow or on-demand) after first value [S161].
-     - Make the core loop playable without a connection, then sync and serve ads when a connection returns.
-     - Treat "offline" as a state the loop handles, not an error screen.
-   - **Confidence:** Medium for the device and network envelope. There is no Indonesian RAM/storage distribution and no evidence on offline-play preference, so the offline requirement rests on network data, not a stated player preference.
+     - Make the loop tolerate interruption and reconnection; F3's persist-on-every-action rule covers most of this. Treat a dropped connection as a state the loop handles, not an error screen.
+     - Full offline play is a hypothesis, not a requirement, and it trades against F5's ad revenue because offline sessions cannot serve ads. Whether prepaid data cost drives size sensitivity is also a hypothesis (per-GB price unverified at source; no quota-behaviour source).
+   - **Confidence:** Medium for the device and network envelope and the small-download recommendation. Low for any offline requirement: the only offline-preference source is a quarantined 2017 survey.
 
-> [Principal Researcher] Gaps and overlaps across F1 to F7. (1) No implication decides the target age rating, yet F1 (no chance-wager mechanics), F3 (chat), and F5 (contextual ads, purchase gating) each branch on it. Without that decision, the constraints cannot be applied. (2) The reported PP Tunas bans on profiling and nudge techniques for under-18s [S169][S178][S199] are not carried into F3's live-event scheduling or F5's rewarded-ad prompts, both of which could count as nudges if children are in the audience. (3) F2 and F4 both claim first-session Time-to-Aha; state which one owns the onboarding sequence so the PRD does not double-count it. (4) F4 and F7 (deferred downloads) and F5 and F6 (price points) already cross-reference each other correctly.
+**Cross-implication rules (peer review, 2026-12-15).** The target age rating is a product decision for the user and is not yet made, so each Q10 constraint is conditional on it. If 3+/7+ is targeted: no chat, contextual ads only, no rescue-type rewarded nodes. If 13+/15+: chat only with a profanity filter, and PP Tunas reportedly requires chat closed for users under 16 [S168][S177]. Any chance-wager mechanic forces 18+ [S168]. If children are likely users, the reported PP Tunas bans on profiling and nudge techniques (Med; PP text not read) [S169][S178][S199] apply to F3's depth layer and timed content and to F5's rewarded prompts. F4 owns the onboarding sequence (order, gates, first reward); F2 owns the content of the world the player onboards into. F4 and F7 (deferred downloads) and F5 and its absorbed F6 content (price tiers net of rail costs) cross-reference each other.
 
 ## Refuted / weak claims
 
@@ -358,16 +367,16 @@ Each implication names the Structural Lever(s) it moves, per `PLAN.md`'s success
 
 | Gap | Blocks | Method that would close it |
 |---|---|---|
-| Reception of our specific concept, theme and price points (Q11) | F1, F2, F5 | Concept test with 2 to 3 themed variants (local vs neutral skin), then a soft-launch A/B |
-| Indonesian casual session length, sessions per day, D1/D7/D30 | F3, F4 | Soft-launch telemetry in Indonesia; this is the only source that answers it |
+| Reception of our specific concept, theme and price points (Q11) | F1, F2, F5 | Concept test with 2 to 3 themed variants (local vs neutral skin), with a pass/fail threshold fixed in the test plan before fielding and a sample that includes players outside Java; then a soft-launch A/B |
+| Indonesian casual session length, sessions per day, D1/D7/D30 | F3, F4 | Soft-launch telemetry in Indonesia; this is the only source that answers it. F4's go/no-go reads D7 against the SEA median of 3.33%, with D1 as a floor |
 | Whether a local-life theme lifts install conversion | F2 | Store-listing A/B (Google Play custom store listings) |
-| Willingness to watch ads vs pay, interstitial tolerance, 2023 onward | F5 | Survey (n ≥ 300 casual players) plus in-game rewarded-ad opt-in rates |
+| Willingness to watch ads vs pay, interstitial tolerance, 2023 onward; data-quota cost of ads and downloads | F5, F7 | Survey (n ≥ 300 casual players) with an item on prepaid data cost, plus in-game rewarded-ad opt-in rates |
 | Indonesian rewarded/banner eCPM, payer conversion, ARPPU | F5 | Soft-launch ad-mediation and store data |
-| Player-level split of payment rails | F6 | Survey, or the store's payment-method mix after soft launch |
+| Player-level split of payment rails | F5 (absorbs F6) | Survey, or the store's payment-method mix after soft launch |
 | RAM/storage distribution of devices in use; offline-play preference | F7 | Soft-launch device analytics; short survey item |
 | Ramadan/Lebaran spending effect on casual games | F3 (event calendar) | Year-on-year read of own soft-launch data across Ramadan |
 | Age, region and income profile of casual players | F1, F2 | Survey with a casual-genre screener |
-| How IGRS examiners treat paid random rewards; whether Google Play IARC emits IGRS ratings | F5 | Indonesian counsel; IGRS portal inquiry |
+| How IGRS examiners treat paid random rewards; whether Google Play IARC emits IGRS ratings; whether PP Tunas applies to a game not built for children but "likely to be accessed by children" | F3, F5 | Indonesian counsel; IGRS portal inquiry |
 
 ## Sources table (S1..Sn)
 
@@ -466,7 +475,7 @@ Mirrors `sources.md`.
 | S89 | Statista, US mobile gamers' reasons for uninstalling (Digital Turbine, Q2 2022) | https://www.statista.com/statistics/1351023/us-mobile-gamers-uninstalling-apps-reasons | found | 2026-12-15 | Statistics aggregator; gated — not accessed. Global (US) proxy. |
 | S90 | Statista, uninstall rate of casual games by country | https://statista.com/statistics/1278896/uninstall-rate-casual-games-selected-countries-by-install | found | 2026-12-15 | Statistics aggregator; gated — not accessed. |
 | S91 | Statista, Indonesia time spent on apps by category | https://statista.com/statistics/1310560/indonesia-time-spent-on-apps-by-category | found | 2026-12-15 | Statistics aggregator; gated — not accessed. |
-| S92 | GameAnalytics, 2025 Mobile Gaming Benchmarks PDF (genre tables) | https://investgame.net/wp-content/uploads/2025/02/2025-GameAnalytics-Mobile-Gaming-Benchmarks.pdf | found | 2026-12-15 | SDK vendor report mirror; not reached (S74 used instead); gated — not accessed. |
+| S92 | GameAnalytics, "2025 Mobile Gaming Benchmarks" (PDF mirror; primary of S74) | https://investgame.net/wp-content/uploads/2025/02/2025-GameAnalytics-Mobile-Gaming-Benchmarks.pdf | found | 2026-12-15 | SDK vendor report mirror. Read in the 2026-12-15 retention follow-up: the PDF was opened directly at this URL and its regional figures (SEA D1 18.28%, D7 3.33%, D28 0.82%; playtime; sessions per day) and genre prose were extracted as text. Not gated. The genre tables are images and were not machine-read, so no figure is taken from them. Vendor-sourced; not market-representative. |
 | S93 | Bisnis.com, "Indonesia uninstall 59 persen aplikasi yang diunduh, kenapa?", 6 Feb 2021 | https://teknologi.bisnis.com/read/20210206/84/1353131/indonesia-uninstall-59-persen-aplikasi-yang-diunduh-kenapa | found | 2026-12-15 | Press reporting AppsFlyer; HTTP 403, not read. Pandemic-period; vendor-sourced. |
 | S94 | GameDev Reports (summarising Sensor Tower; sponsored by PWN Games), "Sensor Tower: Mobile Game Ad Monetization in 2026", 23 Jul 2026 | https://gamedevreports.substack.com/p/sensor-tower-mobile-game-ad-monetization | found | 2026-12-15 | Industry newsletter summarising market-intelligence data. Modelled estimate (ad revenue from CPM benchmarks). |
 | S95 | Katadata Databoks (Akbar Ridwan), "Indonesia's Mobile Game IAP Revenue Growth Over the 3 Last Years", 3 Feb 2026 | https://databoks.katadata.co.id/en/technology-telecommunications/statistics/69814e674687e/indonesias-mobile-game-iap-revenue-growth-over-the-3-last-years | found | 2026-12-15 | Data journalism; article text read, chart paywalled (Rp10,000). Modelled estimate; attributed to Sensor Tower but not named explicitly for the Indonesia chart. |
@@ -595,6 +604,12 @@ Mirrors `sources.md`.
 - **Online panels.** Jakpat, Rakuten and Ipsos are online panels, not probability samples. APJII is the only random-sample source, and it covers all genres.
 - **Taxonomy breaks.** The data.ai 2023 "hypercasual #1" and the Sensor Tower 2025 sub-genres are not comparable, so no 2021 to 2026 genre trend is claimed.
 - **Regulation.** Permen 2/2024 was read in full. The texts of PP Tunas, PP 33/2026 and Permen Komdigi 9/2026 were not read, so claims resting on them are Medium or Low. Nothing here is legal advice.
+- **"Casual" is four constructs.** Sensor Tower's store sub-genre taxonomy, Jakpat 2023's session-length "casual", Rakuten's stated preference for casual games and the Undip self-identified casual sample are not one population. Where two are combined, their agreement is directional only. `evidence.md`'s confidence rule does not say whether a summary-capped source can count as an independence leg; this review treated it as one for direction only.
+- **One Jakpat wave carries much of the behavioural data.** Motive, time of day, day of week, IAP incidence, spend brackets and device come from one 2025 online-panel wave with an unreconciled n (590, 1,203 or "811") in which Mobile Legends is played by 52%. Treat its figures as one source.
+- **Solo-developer feasibility is outside the evidence.** Live-ops capacity, UA budget and the content cost of a progression layer bear on F1, F3 and F5. No source here measures them, and UA and CPI were out of scope.
+- **Payer concentration is unmeasured for Indonesia.** One external vendor report puts the whale share of revenue higher in SEA [ref: R7, see references.md]; F5's high price tier rests on it as a labelled rationale.
+- **Language localization and data cost.** No source measures the effect of a Bahasa Indonesia UI or store listing on downloads, or how prepaid data cost shapes tolerance for downloads and video ads. Both go to the store-listing A/B and the ads-vs-pay survey.
+- **Deferred decision: off-store sales.** Store IAP estimates miss direct-to-consumer and web top-up spend, which is common in SEA [S32][S3]. Selling currency off-store is a scale-stage decision with re-classification consequences [S168], not a launch finding.
 - **Unanswered:** Q11, by design.
 
 ## Principal Researcher QA (2026-12-15)
@@ -636,4 +651,781 @@ The author resolved 16 of the 17 flagged items against `evidence.md` and removed
 
 No finding was added, and no confidence label was raised.
 
+**Still open, for `/review-research`:** the gaps-and-overlaps flag (no implication decides the target age rating, the PP Tunas bans on nudges and profiling are not carried into F3/F5, and F2 and F4 overlap). The target age rating is a product decision for the user. Resolved at peer review (2026-12-15): the constraints are written as conditionals on the rating, the PP Tunas nudge reading is carried into F3 and F5, and F4 owns the onboarding sequence while F2 owns its content. The rating itself remains the user's decision.
+
+## Peer Review
+
+### Debate of 2026-12-15 (litreview; moderated by the Principal Researcher, Mode C)
+
+- **Panel:** Skeptic / Methodologist, Domain Expert / Contextualist, Evidence Auditor / Steelman, run chained so each later seat read the earlier ones.
+- **Judged against:** the README `## Goal`. A solo developer will choose genre, core loop, monetization model and device targets for an Indonesian casual game from F1 to F7, so the bar is whether a decision changes, not whether a decimal moves.
+- **Calibration rule (litreview):** a confidence label may only move to match `evidence.md` and its confidence rules. The Domain Expert's external sources (R1 to R14) validate a labelled rationale. None of them raises a label or stands in for an `evidence.md` claim.
+- **Readiness:** Go stands. 0 Robust, 7 Strengthen, 0 Unsupported. All seven F# map to a Structural Lever, and none is a surface-level tweak. Apply on approval. Action 1 (the S92 source row) must land before any PRD quotes the SEA retention benchmarks.
+
+### Skeptic / Methodologist
+
+- Claim-level labels are honest and match `evidence.md`. The validity problems sit one level up, in the step from evidence to implication.
+- **F1 has one fatal clause.** It excludes hyper-casual using gross-IAP revenue ranks, in a market where the study's own S94 puts ads at 55 to 70% of revenue. The corpus also shows hyper- and hybrid-casual leading SEA downloads and D1.
+- **F5's headline repeats a claim `evidence.md` quarantined** ("A hybrid model ... is the default"), and its pricing maps period-total, all-genre spend brackets onto per-item prices (a unit error).
+- **"Casual" is four constructs** (Sensor Tower taxonomy, Jakpat 2023 session-length class, Rakuten stated preference, Undip self-identified sample), aggregated as one population.
+- **One Jakpat 2025 wave** (n unreconciled at 590, 1,203 or "811"; Mobile Legends played by 52%) carries motive, timing, IAP incidence, spend and gender. The evening and weekend peak may be midcore squad play, and the only casual sample points to daytime waiting-time play.
+- Contrary evidence left unweighed: non-local chart leaders against F2, above-90% 4G against F7's offline clause, Adjust's 33-minute APAC session against the 5-minute proxy.
+- Smaller items: the cross-vendor splice in Theme 4, "binding constraint" and "because" as untested causal claims, TL;DR 4's unsourced pure-ads clause, TL;DR 5's quarantined "getting older", F6's low leverage, and the undecided target age rating on which F1, F3 and F5 constraints branch.
+
+### Domain Expert / Contextualist
+
+- **F1's conclusion is corroborated externally while its argument is invalid.** Global industry sources document hyper-casual's commercial decline, the move to hybrid-casual and puzzle's lead in hybrid-casual revenue (R6 to R9, global proxy, vendor or newsletter). Proposed keeping the clause and re-evidencing it.
+- **F2's mechanism is mislabelled.** Cultural and genre proximity research (R5) supports "shared genre structure, local content" as an appeal and selection pattern, not a comprehension effect. Proposed moving F2's lever to acquisition and store conversion, and noted that proximity varies by region and class inside a nation, so a concept test should sample outside Java.
+- **F3's micro-session core is well grounded** in the casual-games literature (R1 to R4, R13). Live-event scheduling commits a solo developer to live-ops. Rescue-type rewarded continues conflict with the stress-relief motive.
+- **F4 should be judged on D7, not D1.** Retention-prediction research (R10) finds first-session data predicts poorly and first-week data far better.
+- **F5 is the documented industry direction (R6 to R8),** but SEA payer concentration (R7) argues for a price ladder with a high tier, not sachet tiers only. Loot-box research and the global regulatory survey (R11, R12) support avoiding paid randomness.
+- **F6 changes no decision** for a Play-only build and should fold into F5. **F7's offline clause is unsupported;** memory budget is a real constraint at the entry tier (R14).
+- Missing: a solo-developer feasibility lens, payer concentration, competitive density in puzzle, language localization, data cost on prepaid quotas, and organic acquisition channels.
+
+### Evidence Auditor / Steelman
+
+- 41 citations spot-checked; 36 trace cleanly. **Defects:** A1, S92 is cited as read at the primary PDF in `evidence.md` but its `sources.md` row still says "gated — not accessed"; A2, Adjust's 27% appears as both the all-genre average and the top genre's D1; A3, the local-share range drops the Agate 0.5% figure; A4, the phone-play High label drops its independent third source [S51]; A5, "2025 shipments" generalises one quarter; A6, the header still says S1..S209.
+- **Confidence rulings:** gender is "High for direction only; Med for every figure; constructs differ", and the summary cap is not breached under that wording. Idle-time play is High only for the broad construct. The Q5 row should split Medium (when and why) from Low (how long). F1 must split its single Medium.
+- **Coverage audit:** the set comparison passes. Rows Q1, Q2, Q5, Q7, Q8, Q9 and Q10 need edits, and Q8 must be re-pointed before F6 changes.
+- **Adjudications:** R6 to R8 cannot carry F1's clause as a finding, only as external validation of a labelled inference, so the clause survives in a narrower form. Rejected the F2 lever swap because "acquisition" is not one of the four Structural Levers. Steelmanned F3's evening timing as a reach default, and F5's headline as a labelled design inference whose strongest part is its regulatory architecture. F6 should merge into F5, through a stub, because the coverage contract has no merged state.
+- **Use of R1 to R14:** R1, R5, R10, R11, R12 are read academic sources; R6 to R9 and R14 are industry or vendor; R2, R3, R4 and R13 are weaker reads that must never be the sole support for a sentence.
+
+### Moderator rulings on the contested points
+
+1. **F1 hyper-casual clause.** Neither "remove" nor "keep as written". The Auditor's split of mechanic from business model resolves it. The IAP-rank argument is withdrawn because it measures the wrong revenue stream. The clause survives as "do not build a pure ad-funded hyper-casual business", labelled a Low design inference, with R6 to R8 logged as external validation. Two facts temper the Skeptic's counter-argument: the corpus already holds in-corpus support for the hybrid direction (AppsFlyer, hybrid monetization in Asia from about 8% to about 26 to 27% of gaming apps, Low, [S30][S31]), and the 27% "highest D1" for hyper- and hybrid-casual equals Adjust's rounded all-genre average in the primary report [S210], so only the ordering favours them.
+2. **F2 lever.** Keep **Cognitive Load & Mental Models**, scoped to simulation and time-management cores as a hypothesis. "Acquisition and store conversion" is not one of the four Structural Levers in `PLAN.md` and the coverage contract, so a swap would fail the leverage gate. The featuring benefit is recorded as a labelled inference. Time-to-Aha moves off F2: **F4 owns the onboarding sequence; F2 owns the content of the world** the player onboards into. This closes the open F2/F4 overlap flag.
+3. **F6.** Kept as a numbered stub pointing to F5, not retired as `Unsupported`. `Unsupported` means "not grounded enough to stand, or a surface-level tweak"; F6 is neither. Its rails content is grounded at Med and it maps to Flow Topology; only its standalone leverage for a Play-only build is low. A numbered item inside `## Design implications` is the litreview `F#` form the coverage contract defines, so the ID stays defined, nothing is renumbered, and a PRD can dispose of F6 as `Adopted` through F5's slice or as `Rejected`. Retiring it would also force step 6d to drop Q8 to `Unanswered` for content that is in fact supported. Q8 and Q10 are re-pointed to F5 in the same pass (actions 37 and 39).
+4. **F3 evening and weekend timing.** The Auditor's reading holds: the confound weakens a claim about *casual* players, not a scheduling default for reaching phone gamers. Keep it as a reach default at Low, systemic not authored, optional and never gating.
+5. **F5 quarantine.** A design implication is an inference by nature. The defect is the missing label, not the inference. Relabel, lead with the regulatory architecture, and do not raise confidence on external data.
+6. **F4 metric.** D7 is the decision metric with D1 as a floor (R10, single-title study, used as rationale for the metric only).
+7. **Target age rating.** A product decision for the user, not a research finding. The constraints are rewritten as conditionals on the rating.
+8. **Gender summary cap.** The Auditor's ruling stands. A capped source can serve as an independence leg for direction; `evidence.md`'s confidence rule is ambiguous on this and the ambiguity is recorded under Gaps.
+
+### Impact & Leverage Gate
+
+| F# | Structural Lever | Gate result |
+|---|---|---|
+| F1 | Core Interaction Paradigm; Cognitive Load | Pass. Highest-leverage decision in the study. |
+| F2 | Cognitive Load & Mental Models (sim and time-management cores) | Pass, as a hypothesis routed to a concept test. |
+| F3 | Flow Topology; Time-to-Aha | Pass. |
+| F4 | Time-to-Aha; Flow Topology | Pass. The recommendations are market-independent; the Indonesian and SEA evidence calibrates the go/no-go gate. |
+| F5 | Flow Topology; Core Interaction Paradigm | Pass. |
+| F6 | Flow Topology, through F5 | Pass in form; low standalone leverage, so folded into F5 as a stub. Not a surface tweak. |
+| F7 | Time-to-Aha; Flow Topology | Pass. |
+
+No finding is a surface-level UI, colour, button or micro-copy change. No `No-Go (Low Leverage)` verdict applies.
+
+### Strengthened findings
+
+| Finding | Verdict | Confidence Δ | Action |
+|---|---|---|---|
+| F1 — Genre architecture | Strengthen | ↓ (single Medium split: Medium core; High casino and wager constraint; Low hyper-casual exclusion and progression layer) | Narrow the claim: withdraw the IAP-rank argument against hyper-casual; restate as "not a pure ad-funded hyper-casual business", a labelled inference with R6 to R8 as external validation; add rank-not-share, classifier, Roblox and competitive-density caveats (action 18). |
+| F2 — Mental-model transfer | Strengthen | unchanged (Low) | Add a caveat: mechanism becomes a hypothesis for sim and time-management cores; lever stays Cognitive Load only; add contrary cases and the award selection effect; concept test gets a threshold and a sample outside Java (action 19). |
+| F3 — Interruptible micro-session loop | Strengthen | ↓ for the evening and weekend layer (now Low, stated); core unchanged (Medium) | Narrow the claim: evening and weekend as a reach default, not a casual finding; systemic, optional depth layer; name the midcore confound, the Undip tension, the Adjust 33-minute figure and the rescue-node tension (action 20). |
+| F4 — Front-loaded first-session value | Strengthen | unchanged (Low to Medium) | Recalibrate the claim: drop "because"; split the cross-vendor figures; add the client-mix caveat; set a D7 go/no-go with D1 as a floor against the SEA and Indonesia benchmarks (action 21). |
+| F5 — Hybrid monetization architecture | Strengthen | unchanged overall (Low to Medium); label split to show the constraint's existing High/Med | Add a caveat: label the headline a design inference; lead with the regulatory architecture; replace the bracket-to-price mapping with a ladder set from soft-launch data; prefer value-adding rewarded nodes; absorb F6's content (action 22). |
+| F6 — Purchase-path topology | Strengthen | unchanged (Med for rails) | Narrow to a numbered stub pointing to F5; move its decision-bearing content into F5; record off-store sales as deferred; re-point Q8 and Q10 to F5 (actions 23, 37, 39). |
+| F7 — Low-end, small-download, offline-tolerant architecture | Strengthen | ↓ for offline (now Low); core unchanged (Medium) | Narrow the claim: offline becomes interruption and reconnect tolerance; "Q3 2025" not "2025"; state the 2026 up-market shift; memory target from soft-launch analytics; full offline play is a hypothesis that trades against ad revenue (action 24). |
+
+### Actions to apply
+
+Each action names its target, quotes the original wording verbatim, and gives the replacement. Apply in order; the line-level edits (2 to 17) do not overlap the whole-block replacements (18 to 25).
+
+**Sources and factual defects**
+
+1. **Target:** `sources.md`, row S92 (Auditor A1). In the retention follow-up the GameAnalytics 2025 benchmarks PDF was opened directly at the investgame.net mirror and its SEA figures were extracted as text. The row was marked gated only because the genre tables are images. `evidence.md`'s rule that gated sources are never cited as support is therefore not breached, but the row must say so.
+
+Original (`sources.md`):
+```text
+| S92 | GameAnalytics, 2025 Mobile Gaming Benchmarks PDF (genre tables) | https://investgame.net/wp-content/uploads/2025/02/2025-GameAnalytics-Mobile-Gaming-Benchmarks.pdf | found | 2026-12-15 | SDK vendor report mirror; not reached (S74 used instead); gated — not accessed. |
+```
+Replace with:
+```text
+| S92 | GameAnalytics, "2025 Mobile Gaming Benchmarks" (PDF mirror; primary of S74) | https://investgame.net/wp-content/uploads/2025/02/2025-GameAnalytics-Mobile-Gaming-Benchmarks.pdf | found | 2026-12-15 | SDK vendor report mirror. Read in the 2026-12-15 retention follow-up: the PDF was opened directly at this URL and its regional figures (SEA D1 18.28%, D7 3.33%, D28 0.82%; playtime; sessions per day) and genre prose were extracted as text. Not gated. The genre tables are images and were not machine-read, so no figure is taken from them. Vendor-sourced; not market-representative. |
+```
+
+2. **Target:** `SYNTHESIS.md`, `## Sources table (S1..Sn)`, row S92 (mirror of action 1).
+
+Original (`SYNTHESIS.md`):
+```text
+| S92 | GameAnalytics, 2025 Mobile Gaming Benchmarks PDF (genre tables) | https://investgame.net/wp-content/uploads/2025/02/2025-GameAnalytics-Mobile-Gaming-Benchmarks.pdf | found | 2026-12-15 | SDK vendor report mirror; not reached (S74 used instead); gated — not accessed. |
+```
+Replace with the same row as action 1.
+
+3. **Target:** `SYNTHESIS.md`, header (Auditor A6).
+
+Original (`SYNTHESIS.md`):
+```text
+- **Evidence base:** `evidence.md` (verified claims only; refuted and weak claims are reproduced at the end and never used as findings) and `sources.md` (S1..S209, all `found`, accessed 2026-12-15).
+```
+Replace with:
+```text
+- **Evidence base:** `evidence.md` (verified claims only; refuted and weak claims are reproduced at the end and never used as findings) and `sources.md` (S1..S210, all `found`, accessed 2026-12-15). External sources used only to validate labelled rationales are in `references.md` (R1..R14).
+```
+
+4. **Target:** `SYNTHESIS.md`, Theme 1, local-share bullet (Auditor A3).
+
+Original (`SYNTHESIS.md`):
+```text
+- Indonesian developers hold a single-digit share of the domestic market (2.5 to 5% in 2025 to 2026 statements).
+```
+Replace with:
+```text
+- Indonesian developers hold a single-digit share of the domestic market (about 0.5 to 5% in 2025 to 2026 statements; the figures conflict).
+```
+
+5. **Target:** `SYNTHESIS.md`, Theme 2, phone-play bullet (Auditor A4).
+
+Original (`SYNTHESIS.md`):
+```text
+- 93 to 96% of gamers play on a phone (multi-answer item: 28% also play on PC/laptop, 16% on console). (confidence: High; online panels) [S49][S50]
+```
+Replace with:
+```text
+- 93 to 96% of gamers play on a phone (multi-answer item: 28% also play on PC/laptop, 16% on console); a second firm found 69% prefer a smartphone (Jan 2022). (confidence: High; Jakpat online panels, plus Vero × Decision Lab, pandemic-period, thin method) [S49][S50][S51]
+```
+
+6. **Target:** `SYNTHESIS.md`, Theme 4, bullets on the 27% figure (Auditor A2). The Adjust primary report [S210], as extracted in the retention follow-up, states both that all-genre D1 was 27% in 2025 and that hybrid-casual and hyper-casual had the highest D1, "both 27%". The two are consistent only within rounding, so only the ordering is usable.
+
+Original (`SYNTHESIS.md`):
+```text
+- By genre (global only): hyper-casual and hybrid-casual have the highest D1 (27%);
+```
+Replace with:
+```text
+- By genre (global only): hyper-casual and hybrid-casual have the highest D1 in Adjust's data (27%, the same as Adjust's rounded all-genre average, so only the ordering is usable);
+```
+Original (`SYNTHESIS.md`):
+```text
+- Adjust 2025: all-genre D1 averages 27%, and hypercasual and hybrid-casual have the highest D1. (confidence: Med; vendor-sourced, global proxy) [S75]
+```
+Replace with:
+```text
+- Adjust (2025 data): all-genre D1 averages 27%, and hypercasual and hybrid-casual have the highest D1, also reported as 27%. Both figures appear in the primary report, so the genre lead over the average is within rounding. (confidence: Med; vendor-sourced, global proxy) [S75][S210]
+```
+
+7. **Target:** `SYNTHESIS.md`, Theme 4, first bullet (Skeptic X3, the cross-vendor splice). Split into two bullets.
+
+Original (`SYNTHESIS.md`):
+```text
+- Southeast Asia, all genres: the median game has D1 18.28%, D7 3.33% and D28 0.82% (GameAnalytics 2025, 2024 data). In Indonesia, D1 across all genres is 21% (Adjust 2026). Roughly 1 in 5 players returns the next day and under 1 in 100 is still playing at four weeks. (confidence: Med; all-genre, vendor-sourced, not market-representative; SEA proxy for the GameAnalytics figures) [S92][S210]
+```
+Replace with:
+```text
+- Southeast Asia, all genres: the median game has D1 18.28%, D7 3.33% and D28 0.82% (GameAnalytics 2025, 2024 data). Under 1 in 100 players of the median SEA game is still playing at four weeks. (confidence: Med; SEA proxy, all-genre, vendor-sourced, not market-representative) [S92]
+- Indonesia, all genres: D1 is 21% in Adjust's 2026 report (data Jan 2024 to Jan 2026). This is a different vendor and client base from the GameAnalytics figures, not the same cohort. (confidence: Med; all-genre, vendor-sourced, not market-representative) [S210]
+```
+
+**TL;DR**
+
+8. **Target:** `SYNTHESIS.md`, TL;DR 2 (Skeptic X2; Auditor ruling 2).
+
+Original (`SYNTHESIS.md`):
+```text
+2. **Play fills free time and peaks in the evening and at weekends.** 82% of gamers play to fill free time (all-genre). In one casual-specific sample (n=170, Semarang), 52% play while waiting. 78% play mostly between 18:00 and 00:00, and Sunday play (91%) far exceeds weekday play (52 to 54%) (all-genre, online panel). Session length is known only from an APAC vendor proxy (median about 5 minutes). [S53][S57][S76][S74]
+```
+Replace with:
+```text
+2. **Play fills idle time; reported play peaks in the evening and at weekends.** 82% of gamers play to fill free time (all-genre). In one casual-specific sample (n=170, Semarang, mostly aged 18 to 20), 52% play while waiting. 78% play mostly between 18:00 and 00:00, and Sunday play (91%) far exceeds weekday play (52 to 54%) (all-genre, one online-panel wave in which Mobile Legends dominates, so midcore play may drive the peak). Session length is known only from an APAC vendor proxy (median about 5 minutes). [S53][S57][S76][S74]
+```
+
+9. **Target:** `SYNTHESIS.md`, TL;DR 3 (Skeptic X1; Auditor ruling 1).
+
+Original (`SYNTHESIS.md`):
+```text
+3. **Women are over-represented among casual, puzzle and simulation players.** Two independent survey firms agree on this; it is the only strong demographic signal. [S50][S55][S53][S54]
+```
+Replace with:
+```text
+3. **Women are over-represented among players who prefer casual, puzzle and simulation games.** Two independent survey firms agree on the direction, though they measure different constructs (stated preference for casual games vs for puzzle). It is the only strong demographic signal, and it is strong for direction only. [S50][S55][S53][S54]
+```
+
+10. **Target:** `SYNTHESIS.md`, TL;DR 4 (Skeptic: unsourced clause).
+
+Original (`SYNTHESIS.md`):
+```text
+A pure-ads model pays only at large install volumes; a pure-IAP model meets a market where half of spenders stay under Rp100k.
+```
+Replace with:
+```text
+Read together, these figures argue against either pure model (researcher inference, not a sourced claim): ad yield per impression is lower here, and about half of spenders stay under Rp100k in total game spend.
+```
+
+11. **Target:** `SYNTHESIS.md`, TL;DR 5 (Skeptic; Auditor A5).
+
+Original (`SYNTHESIS.md`):
+```text
+5. **The device floor is low and getting older.** About 77% of mobile web traffic is Android. Most 2025 shipments were entry-level phones.
+```
+Replace with:
+```text
+5. **The device floor is low.** About 77% of mobile web traffic is Android. More than half of Q3 2025 shipments were entry-level phones.
+```
+
+**Themes**
+
+12. **Target:** `SYNTHESIS.md`, Theme 1, second bullet (Skeptic: independence of data.ai and Sensor Tower).
+
+Original (`SYNTHESIS.md`):
+```text
+Two independent modelled sources describe the same high-volume, low-revenue-per-download shape.
+```
+Replace with:
+```text
+Two modelled sources describe the same high-volume, low-revenue-per-download shape; they were independent for the 2022 figure, though data.ai is now part of Sensor Tower.
+```
+
+13. **Target:** `SYNTHESIS.md`, Theme 1, sub-genre bullet and Designer's read (Skeptic: classifier, concentration, Roblox; Auditor F1).
+
+Original (`SYNTHESIS.md`):
+```text
+- Q1 2025, Indonesia: 8 of the top 10 download sub-genres are casual.
+```
+Replace with:
+```text
+- Q1 2025, Indonesia: 8 of the top 10 download sub-genres are casual, by the researcher's classification of Sensor Tower's sub-genres (Driving/Flight, Sandbox and Customization counted as casual; Sensor Tower itself reads the list as "strong appetite for fresh casual titles").
+```
+Original (`SYNTHESIS.md`):
+```text
+Match-3 is the only casual sub-genre in the IAP top five, and Simulation|Sandbox is the only casual sub-genre in both the download and the revenue top 10.
+```
+Replace with:
+```text
+Match-3 is the only casual sub-genre in the IAP top five, and Simulation|Sandbox is the only casual sub-genre in both the download and the revenue top 10. These are ranks, not shares, from one quarter of one dataset, and a rank may reflect a single incumbent title: Candy Crush Saga is the only match-3 title in the Q1 2025 game revenue top 10. Roblox is #4 by downloads and #6 by revenue, and the study did not record its Sensor Tower sub-genre. If it is Simulation|Sandbox, the Sandbox overlap describes Roblox rather than an open casual opportunity. That is an open check.
+```
+
+14. **Target:** `SYNTHESIS.md`, Theme 2, gender confidence and local-life pattern (Auditor ruling 1; Skeptic selection effect).
+
+Original (`SYNTHESIS.md`):
+```text
+  (confidence: High; two independent firms; online panels) [S50][S55][S53][S54]
+```
+Replace with:
+```text
+  (confidence: High for direction only; Med for every figure; two independent firms whose constructs differ, stated preference for casual games vs for puzzle; online panels) [S50][S55][S53][S54]
+```
+Original (`SYNTHESIS.md`):
+```text
+  (confidence: Med; association, not causation; editorial awards are not adoption metrics) [S18][S19][S2][S26][S28]
+```
+Replace with:
+```text
+  (confidence: Med; association, not causation; editorial awards are not adoption metrics) [S18][S19][S2][S26][S28]
+- Against the pattern: none of the Q1 2025 top 10 games by downloads is local-themed [S2]; local developers hold about 0.5 to 5% of the market (Theme 1); Best Made in Indonesia is limited to Indonesian developers and so selects on local themes; and no source counts local-themed games that failed. (confidence: Med for the chart composition; the selection effect is a researcher reading)
+```
+
+15. **Target:** `SYNTHESIS.md`, Theme 3, idle-time and time-of-day bullets, plus a new bullet (Skeptic Theme 3; Auditor ruling 2).
+
+Original (`SYNTHESIS.md`):
+```text
+- Among adult casual players in Semarang, 52% play while waiting and 27% in free time. They prefer lightweight, uncomplicated, quick games. The direction matches Jakpat's "fill free time". (confidence: High for direction; Med for exact figures; n=170 convenience sample) [S57][S53]
+```
+Replace with:
+```text
+- Among casual players in Semarang (n=170, mostly aged 18 to 20, convenience sample), 52% play while waiting, 27% in free time and 7% before bed. They prefer lightweight, uncomplicated, quick games. This agrees with Jakpat's all-genre "fill free time" only on the broad construct that play fills idle time; the two survey items differ. (confidence: High for the broad direction; Med for "while waiting" specifically, which is single-source, and for the exact figures) [S57][S53]
+```
+Original (`SYNTHESIS.md`):
+```text
+- 78% play mostly between 18:00 and 00:00. Play on Sunday (91%) and Saturday (83%) far exceeds Monday to Thursday (52 to 54%). (confidence: Med; all-genre, self-report, online panel) [S76]
+```
+Replace with:
+```text
+- 78% play mostly between 18:00 and 00:00. Play on Sunday (91%) and Saturday (83%) far exceeds Monday to Thursday (52 to 54%). The panel is the Jakpat 2025 wave in which Mobile Legends is played by 52% of gamers, so evening squad play in midcore games may drive the peak. On context it is in tension with the casual sample's waiting-time play above. (confidence: Med; all-genre, self-report, online panel) [S76]
+```
+Original (`SYNTHESIS.md`):
+```text
+- APAC/global proxy: the median game session is about 5 min in Asia, at about 4 sessions a day and 21 to 22 min per game per day. (confidence: Med; vendor-sourced, not market-representative) [S74]
+```
+Replace with:
+```text
+- APAC/global proxy: the median game session is about 5 min in Asia, at about 4 sessions a day and 21 to 22 min per game per day. (confidence: Med; vendor-sourced, not market-representative) [S74]
+- Adjust gives an APAC *average* session of 33.14 min in 2025. Its base (top 5,000 apps, average not median) is likely midcore-skewed, so it is set aside as a casual benchmark. (confidence: Low; vendor-sourced, APAC proxy, all-genre) [S75]
+```
+
+16. **Target:** `SYNTHESIS.md`, Theme 4 heading (Skeptic; Domain Expert; Auditor). "Binding constraint" is a comparative causal claim no source tests.
+
+Original (`SYNTHESIS.md`):
+```text
+## Theme 4 — Retention is the binding constraint, and Asia retains worst
+```
+Replace with:
+```text
+## Theme 4 — Retention is low everywhere, and lowest in Asia
+```
+
+17. **Target:** `SYNTHESIS.md`, Theme 4, decline bullet (Skeptic: vendor client-mix).
+
+Original (`SYNTHESIS.md`):
+```text
+- Two vendor datasets agree that D1 declined into 2024/2025 and that median D7 is single-digit. (confidence: Med) [S74][S75]
+```
+Replace with:
+```text
+- Two vendor datasets agree that D1 declined into 2024/2025 and that median D7 is single-digit. Both are SDK client bases whose mix changes year to year, which may account for part of the decline. (confidence: Med) [S74][S75]
+```
+
+**Design implications (F1 to F7)**
+
+18. **Target:** `SYNTHESIS.md`, F1 (whole item).
+
+Original (`SYNTHESIS.md`):
+```text
+1. **F1 — Genre architecture: a puzzle or light-simulation core with a progression spine, not a one-mechanic hyper-casual or a casino game.**
+   - **Lever:** Core Interaction Paradigm; Cognitive Load.
+   - **Evidence:** Casual sub-genres win downloads (8 of the top 10 in Q1 2025), but only match-3, sandbox sim, virtual casino and tycoon reach the revenue top 10 [S2][S3]. Puzzle, board and card retain best over the medium term (global proxy) [S74]. The audience skews female for puzzle and simulation [S50][S55][S53].
+   - **Recommendation:** choose a core mechanic from block or match puzzle or sandbox-style light simulation, the casual sub-genres with a download or revenue rank in Q1 2025. Wrapping it in a long progression structure (levels, a meta-layer to build or decorate) that IAP can be sold into is a hypothesis, inferred from match-3's revenue rank, not a finding; test it in soft launch.
+   - **Constraint (Q10):** rule out domino/gaple/casino formats despite their revenue rank. Any chance-wager mechanic forces 18+ [S168]. Transferable chips are the exact mechanic that got Higgs Domino removed from the stores [S189][S190]. Confirm with Indonesian counsel before launch.
+   - **Confidence:** Medium. Sub-genre ranks come from one modelled dataset for one quarter.
+```
+Replace with:
+```text
+1. **F1 — Genre architecture: a hybrid-casual game, meaning an instant puzzle or light-simulation core with a progression or meta layer; not a pure ad-funded hyper-casual business, and not a casino game.**
+   - **Lever:** Core Interaction Paradigm; Cognitive Load.
+   - **Evidence:**
+     - Casual sub-genres take 8 of the top 10 download slots in Q1 2025 (researcher's classification of Sensor Tower's sub-genres). Only match-3, sandbox sim, virtual casino and tycoon reach the revenue top 10, ranked by gross IAP [S2][S3]. These are ranks, not shares, from one dataset for one quarter, and a rank may reflect one incumbent title (Candy Crush Saga for match-3; *Block Blast!* for block-puzzle download growth). Roblox's sub-genre is an open check (Theme 1).
+     - Puzzle, board and card retain best over the medium term (global proxy) [S74].
+     - Hyper- and hybrid-casual titles lead SEA download charts (Q1 2025, SEA proxy) [S2][S3]. Adjust ranks them highest on D1 globally, at 27%, which equals its rounded all-genre average, so only the ordering is usable [S210].
+     - Hybrid monetization (IAP plus ads) in Asia rose from about 8% of gaming apps in 2023 to about 26 to 27% in Q1 2025 (Low; APAC proxy, vendor-sourced, snippet-only) [S30][S31].
+     - Women are over-represented among players who prefer puzzle and simulation (direction only; constructs differ) [S50][S55][S53].
+   - **Recommendation:**
+     - Choose a core mechanic from block or match puzzle or sandbox-style light simulation, the casual sub-genres with a download or revenue rank in Q1 2025.
+     - Wrap it in a progression or meta layer (levels, a meta-layer to build or decorate) that IAP can be sold into. This is a hypothesis inferred from match-3's revenue rank, not a finding; test it in soft launch.
+     - Do not build a pure ad-funded hyper-casual business. This is a design inference, not an `evidence.md` claim. The gross-IAP ranks above cannot judge an ad-funded genre in a market where ads carry an estimated 55 to 70% of revenue [S94], so they are not the argument. The argument is that the pure hyper-casual model depends on a paid-UA testing pipeline a solo developer does not have, and that ad yield here is lower than in the markets where that model was built (interstitial eCPM about one-third of the US, Low) [S106]. External global-proxy industry sources report hyper-casual's commercial decline and the shift to hybrid-casual [ref: R6, R7, R8, see references.md]. UA and CPI are outside this study's scope, so the clause stays Low.
+     - Puzzle is the most contested hybrid-casual segment globally [ref: R6, R9, see references.md], and competitive density in Indonesia is unmeasured (Q1). Differentiation (F2) is what makes the segment enterable.
+   - **Constraint (Q10):** rule out domino/gaple/casino formats despite their revenue rank. Any chance-wager mechanic forces 18+ [S168]. Transferable chips are the exact mechanic that got Higgs Domino removed from the stores [S189][S190]. Confirm with Indonesian counsel before launch.
+   - **Confidence:** split. Medium for the puzzle or light-sim core (one modelled dataset, one quarter). High for the casino and wager exclusion as a constraint (Permen 2/2024 text). Low for the pure hyper-casual exclusion and for the progression layer, both inferences.
+```
+
+19. **Target:** `SYNTHESIS.md`, F2 (whole item).
+
+Original (`SYNTHESIS.md`):
+```text
+2. **F2 — Mental-model transfer: set the proven mechanic inside an everyday Indonesian schema.**
+   - **Lever:** Cognitive Load & Mental Models; Time-to-Aha.
+   - **Evidence:** *Ojol The Game* went viral in 2024 [S18][S19]; *Bus Simulator Indonesia* was on Indonesia's download-growth chart in Q1 2025 [S2]; the tenun match-3 and the satay time-manager won Google Play's Best Made in Indonesia in 2025 and 2026 [S26][S28]. Higgs Domino's appeal is linked to rules players already know [S20] (Low).
+   - **Recommendation:** treat the theme as an onboarding device. A familiar setting (street food stall, ojol route, warung, market) lets players predict what objects do before the tutorial says so. Keep the mechanic global-proven and the skin local.
+   - **Confidence:** Low. The evidence is cases and editorial picks, not measured effects. It is the first thing to concept-test (see Evidence gaps).
+```
+Replace with:
+```text
+2. **F2 — Mental-model transfer: set the proven mechanic inside an everyday Indonesian schema (a hypothesis to concept-test).**
+   - **Lever:** Cognitive Load & Mental Models, for simulation and time-management cores. F4 owns the onboarding sequence (order, gates, first reward); F2 owns the content of the world the player onboards into.
+   - **Evidence:** *Ojol The Game* went viral in 2024 [S18][S19]; *Bus Simulator Indonesia* was on Indonesia's download-growth chart in Q1 2025 [S2]; the tenun match-3 and the satay time-manager won Google Play's Best Made in Indonesia in 2025 and 2026 [S26][S28]. Higgs Domino's appeal is linked to rules players already know [S20] (Low). Against this: none of the Q1 2025 top 10 games by downloads is local-themed [S2]; local developers hold about 0.5 to 5% of the domestic market [S10][S11][S12][S16][S17]; the award is limited to Indonesian developers and so selects on local themes; and no source counts local-themed games that failed. External media research on cultural and genre proximity describes the same "shared genre structure, local content" preference, measured as appeal and selection, not comprehension [ref: R5, see references.md].
+   - **Recommendation:**
+     - Keep the mechanic global-proven and the skin local.
+     - For a simulation or time-management core, a familiar setting (street food stall, ojol route, warung, market) may let players predict what objects do before the tutorial says so. This is an untested hypothesis. For abstract cores (match-3, block puzzle) the theme is unlikely to change rule comprehension, so there it works as appeal, not onboarding.
+     - Concept-test the local skin against a neutral skin, with a pass/fail threshold fixed in the test plan before fielding, and sample outside Java, since proximity effects differ by region and class within a nation [ref: R5].
+     - Possible side benefit (researcher inference): a local theme may make editorial featuring such as Best Made in Indonesia more reachable, an acquisition channel that costs no UA money.
+   - **Confidence:** Low. The evidence is cases and editorial picks, not measured effects. It is the first thing to concept-test (see Evidence gaps).
+```
+
+20. **Target:** `SYNTHESIS.md`, F3 (whole item).
+
+Original (`SYNTHESIS.md`):
+```text
+3. **F3 — Interruptible micro-session loop, with optional depth timed to the evening and weekend peaks.**
+   - **Lever:** Flow Topology; Time-to-Aha.
+   - **Evidence:**
+     - 82% of gamers play to fill free time (all-genre) [S53]; in one casual sample, 52% play while waiting [S57].
+     - Players prefer quick, lightweight games [S57].
+     - Median sessions in Asia are about 5 min (proxy) [S74].
+     - 78% play mostly from 18:00 to 00:00, and weekend play is far above weekday play [S76].
+   - **Recommendation:**
+     - Make the atomic unit (one level or one order cycle) completable inside a few minutes.
+     - Persist state on every action so an interruption costs nothing.
+     - Add a longer, optional layer (events, a meta build, a weekly challenge) that pays off in evening and weekend sessions. Whether evening and weekend sessions are longer is not measured (S76 shows when people play, not for how long); treat this layer as a hypothesis for soft-launch telemetry.
+     - Schedule live events for the evening window and for weekends.
+   - **Constraint (Q10):** if social features are added, a 3+/7+ rating forbids chat, and 13+/15+ requires filtered chat [S168]. PP Tunas reportedly requires chat closed for under-16s [S177]. Prefer non-chat social mechanics such as asynchronous gifting or leaderboards. Re-confirm leaderboards with counsel.
+   - **Confidence:** Medium for time-of-day and context; Low for session length (proxy only).
+```
+Replace with:
+```text
+3. **F3 — Interruptible micro-session loop, with an optional, systemic depth layer defaulted to the evening and weekend windows.**
+   - **Lever:** Flow Topology; Time-to-Aha.
+   - **Evidence:**
+     - 82% of gamers play to fill free time (all-genre, one Jakpat 2025 online-panel wave) [S53]. In one casual sample (n=170, one city, mostly aged 18 to 20, convenience), 52% play while waiting and 7% before bed [S57].
+     - Players prefer quick, lightweight games [S57].
+     - Median sessions in Asia are about 5 min (GameAnalytics proxy) [S74]. Adjust's APAC average of 33.14 min is set aside: it averages the top 5,000 apps and is likely midcore-skewed (Low) [S75].
+     - 78% play mostly from 18:00 to 00:00, and weekend play is far above weekday play [S76]. This is all-genre data from the same Jakpat wave, in which Mobile Legends is played by 52%, so midcore squad play may drive it. On context it is in tension with the casual sample's waiting-time play.
+   - **Recommendation:**
+     - Make the atomic unit (one level or one order cycle) completable inside a few minutes.
+     - Persist state on every action so an interruption costs nothing.
+     - Add a longer, optional depth layer (a meta build, a weekly challenge). Make it systemic, generated from existing content, rather than authored live-ops that a solo developer would have to staff at peak hours (researcher inference). Keep it optional and never a gate.
+     - Default any timed content to the evening and weekend windows in which Indonesian phone gamers of all genres report playing. This is a reach default, not a finding about casual players; replace it with soft-launch telemetry. Whether evening and weekend sessions are longer is not measured.
+     - Prefer low-punishment failure states. Stress relief is a reported motive (60%, all-genre) [S53], and fail-walls placed to sell continues work against it (researcher inference; see F5). External research on casual play and stress points the same way [ref: R2, R13, see references.md; supportive only].
+   - **Constraint (Q10):** if social features are added, a 3+/7+ rating forbids chat, and 13+/15+ requires filtered chat [S168]. PP Tunas reportedly requires chat closed for under-16s [S177]. Prefer non-chat social mechanics such as asynchronous gifting or leaderboards. Re-confirm leaderboards with counsel. If children are likely users, the reported PP Tunas ban on nudge techniques (Med; PP text not read) [S169][S178][S199] applies to how the depth layer and timed content are prompted.
+   - **Confidence:** Medium for the micro-session core and the idle-time context. Low for session length (proxy only). Low for the evening and weekend depth layer and the timing of timed content.
+```
+
+21. **Target:** `SYNTHESIS.md`, F4 (whole item).
+
+Original (`SYNTHESIS.md`):
+```text
+4. **F4 — Front-loaded first-session value, because retention is low and falling.**
+   - **Lever:** Time-to-Aha; Flow Topology.
+   - **Evidence:**
+     - Median D7 is single-digit and declining [S74][S75].
+     - Asia retains worst [S74].
+     - Indonesia's all-genre D1 is 21%, and the median SEA game keeps 0.82% of players at D28 [S92][S210].
+     - More than half of gaming apps are uninstalled within 30 days [S82].
+     - Vendor reading links day-1 uninstalls to a gap between the ad's promise and the game [S82] (Low: vendor interpretation, not a user survey).
+   - **Recommendation:**
+     - Put the core mechanic in the player's hands in the first session, before any account, permission or download gate.
+     - Make the first reward land inside the first session.
+     - Make the store and ad creative show the actual core loop.
+     - Defer asset downloads that are not needed for the first session (see F7).
+   - **Confidence:** Low to Medium. Benchmarks are global/APAC vendor proxies, not Indonesian casual data.
+```
+Replace with:
+```text
+4. **F4 — Front-loaded first-session value, judged at soft launch against a regional retention benchmark.**
+   - **Lever:** Time-to-Aha; Flow Topology.
+   - **Evidence:**
+     - Median D7 is single-digit and declined into 2024/2025 in two vendor datasets [S74][S75]. Vendor client-base mix changes year to year and may drive part of that decline.
+     - Asia retains worst [S74].
+     - GameAnalytics puts the median SEA game at D1 18.28%, D7 3.33% and D28 0.82% (all-genre) [S92]. Separately, Adjust puts Indonesia's all-genre D1 at 21% [S210]. These come from different vendors and are not one cohort.
+     - More than half of gaming apps are uninstalled within 30 days [S82].
+     - Vendor reading links day-1 uninstalls to a gap between the ad's promise and the game [S82] (Low: vendor interpretation, not a user survey).
+   - **Recommendation:**
+     - Put the core mechanic in the player's hands in the first session, before any account, permission or download gate.
+     - Make the first reward land inside the first session.
+     - Make the store and ad creative show the actual core loop.
+     - Defer asset downloads that are not needed for the first session (see F7).
+     - These four are standard practice in any market, and none was tested by these sources. What the Indonesian and SEA evidence adds is the gate: at soft launch, judge the loop on D7 as the decision metric, with D1 as a floor, against the SEA median D7 of 3.33% and the Indonesia all-genre D1 of 21%. External retention-prediction research finds that first-session data predicts later retention poorly and first-week data far better [ref: R10, see references.md; single-title study].
+   - **Confidence:** Low to Medium. Benchmarks are all-genre vendor data and global or APAC proxies, not Indonesian casual data.
+```
+
+22. **Target:** `SYNTHESIS.md`, F5 (whole item).
+
+Original (`SYNTHESIS.md`):
+```text
+5. **F5 — Hybrid monetization architecture: rewarded ads as an opt-in loop node, small-ticket IAP on top, and a fixed model at launch.**
+   - **Lever:** Flow Topology (where ads and IAP sit in the loop); Core Interaction Paradigm (opt-in rewarded vs forced interstitial).
+   - **Evidence:**
+     - Ads deliver an estimated 55 to 70% of revenue in markets like Indonesia [S94].
+     - eCPM is about one-third of the US (interstitial, one vendor) [S106].
+     - Rewarded is the highest-paying format in global and APAC vendor data (no Indonesian format-level data) [S104][S103].
+     - About half of spenders spend under Rp100k [S97][S98].
+     - IAP-led hybrid-casual out-earns ad-dominated titles globally [S94].
+     - A 2021 vendor survey says most Indonesian players prefer watching ads to paying [S96] (Low).
+   - **Recommendation:**
+     - Design rewarded-ad placements as player-chosen loop nodes: continue, double reward, extra move.
+     - Keep forced interstitials rare and away from the first session (F4).
+     - Price IAP in sachet tiers that sit inside the under-Rp100k bracket where about half of spenders sit.
+     - Sell progression and convenience, not chance.
+   - **Constraint (Q10):** paid random rewards are a grey zone with no published examiner standard. Luck or wager play that uses money or tradable assets *and* offers cash-out makes the game unclassifiable [S168]; transferable currency with a real-money resale market is the mechanic behind the Higgs Domino removal [S189][S190]. Every change to monetization, ads or payment features triggers re-classification [S168], so settle the model before wide launch and batch later monetization changes into planned re-classifications. The cost of a re-classification is not measured, and whether a soft launch in Indonesia itself needs classification should be confirmed with counsel. Reported PP Tunas rules on parental consent for under-17 transactions and on personalised ads [S178][S179] point the same way: if the target rating includes children, use contextual ads and gate purchases. Confirm with Indonesian counsel before launch.
+   - **Confidence:** Low to Medium. eCPM and spend figures are vendor or all-genre, and there is no Indonesian payer-conversion data.
+```
+Replace with:
+```text
+5. **F5 — Monetization architecture fixed before classification: no paid randomness, rewarded ads as opt-in nodes that add value, and an IAP price ladder set from soft-launch data (design inference).**
+   - **Lever:** Flow Topology (where ads and IAP sit in the loop, and the purchase path from intent to entitlement); Core Interaction Paradigm (opt-in rewarded vs forced interstitial).
+   - **Status of the headline:** a design inference from S94, S97 and S106. `evidence.md` quarantines "A hybrid model ... is the default for a casual game in Indonesia" as inference, not evidence, and that ruling stands for the market claim. The hybrid direction is consistent with in-corpus APAC data (Low) [S30][S31] and with external global industry data [ref: R6, R7, R8, see references.md]. Neither raises the confidence.
+   - **Evidence:**
+     - Ads deliver an estimated 55 to 70% of revenue in markets like Indonesia (modelled, market group) [S94].
+     - Indonesia's best-month interstitial eCPM was about one-third of the US best month (Low: one vendor network, peak to peak, different months) [S106].
+     - Rewarded is the highest-paying format in global and APAC vendor data (no Indonesian format-level data) [S104][S103].
+     - 52% of gamers report in-app purchases or top-up, and about half of spenders are under Rp100k in total game spend, which includes non-IAP items (all-genre, self-report, one Jakpat 2025 wave in which Mobile Legends is played by 52%) [S97][S98]. No transaction-size data exists.
+     - The same source that puts ads at 55 to 70% also reports that IAP-led hybrid-casual titles out-earn ad-dominated ones globally, and that major studios are testing ads in markets with fewer payers [S94]. The evidence cuts both ways.
+     - A 2021 vendor survey says most Indonesian players prefer watching ads to paying [S96] (Low; pandemic-period; no ad-vs-pay attitude data after 2021).
+     - Absorbed from F6: Google Play in Indonesia already carries e-wallets, carrier billing and minimarket gift cards [S134][S135]. Telkomsel carrier billing adds about 31% to the item price in its worked example [S126]; part of that is PMSE and VAT, which may apply on any rail (inference from [S204][S205][S206]).
+   - **Recommendation:**
+     - Sell progression and convenience, not chance: no paid random rewards and no transferable currency.
+     - Design rewarded-ad placements as player-chosen loop nodes that add value (double reward, bonus content, an extra move). Avoid rescue-type nodes that sell an exit from engineered failure: they work against the stress-relief motive (F3), and they may count as a nudge under PP Tunas if children are likely users.
+     - Keep forced interstitials rare and away from the first session (F4).
+     - Offer IAP on a price ladder: low entry tiers for conversion and at least one high-value tier (a bundle or pass) for a concentrated payer tail. Set the tier prices from soft-launch purchase data, net of rail fees and tax. The high tier rests on one external vendor figure for SEA payer concentration [ref: R7, see references.md], so it is a labelled rationale, not a finding.
+     - Absorbed from F6: sell through Google Play billing, which exposes the local rails, and never make a card the only route to purchase.
+   - **Constraint (Q10):** paid random rewards are a grey zone with no published examiner standard. Luck or wager play that uses money or tradable assets *and* offers cash-out makes the game unclassifiable [S168]; transferable currency with a real-money resale market is the mechanic behind the Higgs Domino removal [S189][S190]. Every change to monetization, ads or payment features triggers re-classification [S168], so settle the model before wide launch and batch later monetization changes into planned re-classifications. The cost of a re-classification is not measured, and whether a soft launch in Indonesia itself needs classification should be confirmed with counsel. Reported PP Tunas rules on parental consent for under-17 transactions and on personalised ads [S178][S179] point the same way: if the target rating includes children, use contextual ads and gate purchases. External loot-box research and the global regulatory direction support avoiding paid randomness [ref: R11, R12, see references.md]. Confirm with Indonesian counsel before launch.
+   - **Confidence:** Low to Medium for the revenue mix and pricing: eCPM and spend figures are vendor or all-genre, and there is no Indonesian payer-conversion or transaction-size data. The Q10 constraint keeps its Theme 7 labels: High for the cash-out test and the re-classification trigger (Permen 2/2024 text); Med for how examiners treat paid randomness and for the Higgs precedent.
+```
+
+23. **Target:** `SYNTHESIS.md`, F6 (whole item, kept as a stub; see moderator ruling 3).
+
+Original (`SYNTHESIS.md`):
+```text
+6. **F6 — Purchase-path topology built on local rails, priced for rail costs.**
+   - **Lever:** Flow Topology (the purchase path from intent to entitlement).
+   - **Evidence:**
+     - About 44% of adults have no financial or mobile-money account (population-level) [S137][S138].
+     - Google Play in Indonesia already carries e-wallets, carrier billing and minimarket gift cards [S134][S135].
+     - Telkomsel carrier billing adds about 31% to the item price in its worked example, part of which is PMSE and VAT that may apply on any rail [S126].
+     - Payment vendors describe e-wallets as the main rail for game spend [S99][S123][S124][S125] (Med, vendor-sourced); Ipsos shows which e-wallet brands are used for top-up [S122].
+   - **Recommendation:**
+     - Never make a card the only route to purchase.
+     - Rely on Google Play billing, which exposes the local rails, rather than building a card checkout.
+     - Set IAP price points so that the carrier rail's fee uplift still lands inside the spend brackets players occupy (F5).
+   - **Constraint (Q10):** the self-assessment form discloses payment features, and changing them triggers re-classification [S168].
+   - **Confidence:** Medium for the rails; Low for player-level rail shares, which are not measured.
+```
+Replace with:
+```text
+6. **F6 — Purchase-path topology on local rails (folded into F5).** Peer review (2026-12-15) found the content grounded (rails Med) but of low standalone leverage for a Google-Play-only build, where Play billing exposing the local rails is the platform default. Its decision-bearing content (rail fees and tax compress net revenue per tier; never card-only) now sits in F5's evidence and recommendation. Lever: Flow Topology, through F5. The ID is kept, not retired: a PRD disposes of F6 as `Adopted` through F5's slice, or as `Rejected`. The unbanked share (about 44% of adults, population-level) stays in Theme 5. Selling currency off-store is recorded as a deferred decision in `## Gaps & caveats`, not as a finding.
+```
+
+24. **Target:** `SYNTHESIS.md`, F7 (whole item).
+
+Original (`SYNTHESIS.md`):
+```text
+7. **F7 — Low-end, small-first-download, offline-tolerant technical architecture.**
+   - **Lever:** Time-to-Aha (download size and first-load time before first value); Flow Topology (offline and reconnect state transitions).
+   - **Evidence:**
+     - More than half of 2025 shipments were entry-level [S147][S148].
+     - Q3 2026 shipments fell 43% YoY, and in Q1 2026 buyers deferred purchases or bought used phones [S148][S149]. That the installed base will age is an inference from this, not a measured fact.
+     - The 10th-percentile download speed is 5.69 Mbps [S152].
+     - Each +6 MB correlated with −1% install conversion, and size matters more in emerging markets (global proxy) [S160][S161].
+   - **Recommendation:**
+     - Budget performance for an older entry-level Android phone.
+     - Keep the base install small, and stage non-essential assets via Play Asset Delivery (fast-follow or on-demand) after first value [S161].
+     - Make the core loop playable without a connection, then sync and serve ads when a connection returns.
+     - Treat "offline" as a state the loop handles, not an error screen.
+   - **Confidence:** Medium for the device and network envelope. There is no Indonesian RAM/storage distribution and no evidence on offline-play preference, so the offline requirement rests on network data, not a stated player preference.
+```
+Replace with:
+```text
+7. **F7 — Low-end, small-first-download, interruption-tolerant technical architecture.**
+   - **Lever:** Time-to-Aha (download size and first-load time before first value); Flow Topology (interruption and reconnect state transitions).
+   - **Evidence:**
+     - More than half of Q3 2025 shipments were entry-level [S147][S148].
+     - Q3 2026 shipments fell 43% YoY, the sub-US$150 share fell from 55% to 23 to 24%, and in Q1 2026 buyers deferred purchases or bought used phones [S148][S149]. New shipments are moving up in price, so the low floor rests on the existing entry-level base staying in use. That the installed base will age is an inference from this, not a measured fact.
+     - The 10th-percentile download speed is 5.69 Mbps, while 4G availability exceeds 90% on every major island group [S152][S153][S154]. This supports a small first download; it does not show that players are offline.
+     - Each +6 MB correlated with −1% install conversion, and size matters more in emerging markets (global proxy, 2017, correlation only; one developer case study found a far smaller effect) [S160][S161][S162].
+   - **Recommendation:**
+     - Budget performance and memory for an entry-tier Android phone, with the RAM and memory target set from soft-launch device analytics, since no RAM or storage distribution exists. External platform guidance treats memory as a first-class constraint at that tier [ref: R14, see references.md].
+     - Keep the base install small, and stage non-essential assets via Play Asset Delivery (fast-follow or on-demand) after first value [S161].
+     - Make the loop tolerate interruption and reconnection; F3's persist-on-every-action rule covers most of this. Treat a dropped connection as a state the loop handles, not an error screen.
+     - Full offline play is a hypothesis, not a requirement, and it trades against F5's ad revenue because offline sessions cannot serve ads. Whether prepaid data cost drives size sensitivity is also a hypothesis (per-GB price unverified at source; no quota-behaviour source).
+   - **Confidence:** Medium for the device and network envelope and the small-download recommendation. Low for any offline requirement: the only offline-preference source is a quarantined 2017 survey.
+```
+
+25. **Target:** `SYNTHESIS.md`, the `> [Principal Researcher]` gaps-and-overlaps callout under `## Design implications`. Resolved by this review; replace the callout with a standing rule.
+
+Original (`SYNTHESIS.md`):
+```text
+> [Principal Researcher] Gaps and overlaps across F1 to F7. (1) No implication decides the target age rating, yet F1 (no chance-wager mechanics), F3 (chat), and F5 (contextual ads, purchase gating) each branch on it. Without that decision, the constraints cannot be applied. (2) The reported PP Tunas bans on profiling and nudge techniques for under-18s [S169][S178][S199] are not carried into F3's live-event scheduling or F5's rewarded-ad prompts, both of which could count as nudges if children are in the audience. (3) F2 and F4 both claim first-session Time-to-Aha; state which one owns the onboarding sequence so the PRD does not double-count it. (4) F4 and F7 (deferred downloads) and F5 and F6 (price points) already cross-reference each other correctly.
+```
+Replace with:
+```text
+**Cross-implication rules (peer review, 2026-12-15).** The target age rating is a product decision for the user and is not yet made, so each Q10 constraint is conditional on it. If 3+/7+ is targeted: no chat, contextual ads only, no rescue-type rewarded nodes. If 13+/15+: chat only with a profanity filter, and PP Tunas reportedly requires chat closed for users under 16 [S168][S177]. Any chance-wager mechanic forces 18+ [S168]. If children are likely users, the reported PP Tunas bans on profiling and nudge techniques (Med; PP text not read) [S169][S178][S199] apply to F3's depth layer and timed content and to F5's rewarded prompts. F4 owns the onboarding sequence (order, gates, first reward); F2 owns the content of the world the player onboards into. F4 and F7 (deferred downloads) and F5 and its absorbed F6 content (price tiers net of rail costs) cross-reference each other.
+```
+
+**Gaps, evidence gaps and QA record**
+
+26. **Target:** `SYNTHESIS.md`, `## Gaps & caveats`. Insert these bullets immediately before the existing `- **Unanswered:** Q11, by design.` line, which stays unchanged.
+
+Original (`SYNTHESIS.md`):
+```text
+- **Unanswered:** Q11, by design.
+```
+Replace with:
+```text
+- **"Casual" is four constructs.** Sensor Tower's store sub-genre taxonomy, Jakpat 2023's session-length "casual", Rakuten's stated preference for casual games and the Undip self-identified casual sample are not one population. Where two are combined, their agreement is directional only. `evidence.md`'s confidence rule does not say whether a summary-capped source can count as an independence leg; this review treated it as one for direction only.
+- **One Jakpat wave carries much of the behavioural data.** Motive, time of day, day of week, IAP incidence, spend brackets and device come from one 2025 online-panel wave with an unreconciled n (590, 1,203 or "811") in which Mobile Legends is played by 52%. Treat its figures as one source.
+- **Solo-developer feasibility is outside the evidence.** Live-ops capacity, UA budget and the content cost of a progression layer bear on F1, F3 and F5. No source here measures them, and UA and CPI were out of scope.
+- **Payer concentration is unmeasured for Indonesia.** One external vendor report puts the whale share of revenue higher in SEA [ref: R7, see references.md]; F5's high price tier rests on it as a labelled rationale.
+- **Language localization and data cost.** No source measures the effect of a Bahasa Indonesia UI or store listing on downloads, or how prepaid data cost shapes tolerance for downloads and video ads. Both go to the store-listing A/B and the ads-vs-pay survey.
+- **Deferred decision: off-store sales.** Store IAP estimates miss direct-to-consumer and web top-up spend, which is common in SEA [S32][S3]. Selling currency off-store is a scale-stage decision with re-classification consequences [S168], not a launch finding.
+- **Unanswered:** Q11, by design.
+```
+
+27. **Target:** `SYNTHESIS.md`, `## Evidence gaps for primary research`, concept-test row (Skeptic F2; Domain Expert R5).
+
+Original (`SYNTHESIS.md`):
+```text
+| Reception of our specific concept, theme and price points (Q11) | F1, F2, F5 | Concept test with 2 to 3 themed variants (local vs neutral skin), then a soft-launch A/B |
+```
+Replace with:
+```text
+| Reception of our specific concept, theme and price points (Q11) | F1, F2, F5 | Concept test with 2 to 3 themed variants (local vs neutral skin), with a pass/fail threshold fixed in the test plan before fielding and a sample that includes players outside Java; then a soft-launch A/B |
+```
+
+28. **Target:** `SYNTHESIS.md`, `## Evidence gaps for primary research`, telemetry row (Domain Expert F4).
+
+Original (`SYNTHESIS.md`):
+```text
+| Indonesian casual session length, sessions per day, D1/D7/D30 | F3, F4 | Soft-launch telemetry in Indonesia; this is the only source that answers it |
+```
+Replace with:
+```text
+| Indonesian casual session length, sessions per day, D1/D7/D30 | F3, F4 | Soft-launch telemetry in Indonesia; this is the only source that answers it. F4's go/no-go reads D7 against the SEA median of 3.33%, with D1 as a floor |
+```
+
+29. **Target:** `SYNTHESIS.md`, `## Evidence gaps for primary research`, ads-vs-pay row (Domain Expert F5, F7).
+
+Original (`SYNTHESIS.md`):
+```text
+| Willingness to watch ads vs pay, interstitial tolerance, 2023 onward | F5 | Survey (n ≥ 300 casual players) plus in-game rewarded-ad opt-in rates |
+```
+Replace with:
+```text
+| Willingness to watch ads vs pay, interstitial tolerance, 2023 onward; data-quota cost of ads and downloads | F5, F7 | Survey (n ≥ 300 casual players) with an item on prepaid data cost, plus in-game rewarded-ad opt-in rates |
+```
+
+30. **Target:** `SYNTHESIS.md`, `## Evidence gaps for primary research`, payment-rails row (F6 folded into F5).
+
+Original (`SYNTHESIS.md`):
+```text
+| Player-level split of payment rails | F6 | Survey, or the store's payment-method mix after soft launch |
+```
+Replace with:
+```text
+| Player-level split of payment rails | F5 (absorbs F6) | Survey, or the store's payment-method mix after soft launch |
+```
+
+31. **Target:** `SYNTHESIS.md`, `## Evidence gaps for primary research`, counsel row (Skeptic X4).
+
+Original (`SYNTHESIS.md`):
+```text
+| How IGRS examiners treat paid random rewards; whether Google Play IARC emits IGRS ratings | F5 | Indonesian counsel; IGRS portal inquiry |
+```
+Replace with:
+```text
+| How IGRS examiners treat paid random rewards; whether Google Play IARC emits IGRS ratings; whether PP Tunas applies to a game not built for children but "likely to be accessed by children" | F3, F5 | Indonesian counsel; IGRS portal inquiry |
+```
+
+32. **Target:** `SYNTHESIS.md`, `## Principal Researcher QA`, the "Still open" paragraph. Keep it and append the resolution.
+
+Original (`SYNTHESIS.md`):
+```text
 **Still open, for `/review-research`:** the gaps-and-overlaps flag (no implication decides the target age rating, the PP Tunas bans on nudges and profiling are not carried into F3/F5, and F2 and F4 overlap). The target age rating is a product decision for the user.
+```
+Replace with:
+```text
+**Still open, for `/review-research`:** the gaps-and-overlaps flag (no implication decides the target age rating, the PP Tunas bans on nudges and profiling are not carried into F3/F5, and F2 and F4 overlap). The target age rating is a product decision for the user. Resolved at peer review (2026-12-15): the constraints are written as conditionals on the rating, the PP Tunas nudge reading is carried into F3 and F5, and F4 owns the onboarding sequence while F2 owns its content. The rating itself remains the user's decision.
+```
+
+**Coverage table refresh** (no row is retracted, so no `Status` drops; rows are corrected for scope, confidence and the F6 re-pointing)
+
+33. **Target:** `SYNTHESIS.md`, coverage row Q1 (Skeptic; Auditor).
+
+Original (`SYNTHESIS.md`):
+```text
+| Q1 | Which casual sub-genres lead downloads and revenue; mix shift; competitive density | Partial | F1. Sub-genre ranks for Q1 2025 only. Missing: Indonesian revenue shares by sub-genre, a comparable 2021 to 2026 series, and word/merge/idle download data. | Medium |
+```
+Replace with:
+```text
+| Q1 | Which casual sub-genres lead downloads and revenue; mix shift; competitive density | Partial | F1. Sub-genre ranks, not shares, for Q1 2025 only, from one dataset. Missing: Indonesian revenue shares by sub-genre, active-user splits by sub-genre, competitive density (local vs foreign publisher share per sub-genre), a comparable 2021 to 2026 series, and word/merge/idle download data. | Medium |
+```
+
+34. **Target:** `SYNTHESIS.md`, coverage row Q2 (Auditor: F2 carries no demographic content; gender ruling).
+
+Original (`SYNTHESIS.md`):
+```text
+| Q2 | Who the casual player is | Partial | F1, F2. Gender split is strong. Missing: any age, region, urban/rural or income split of casual players. | Medium |
+```
+Replace with:
+```text
+| Q2 | Who the casual player is | Partial | F1. Gender direction is consistent across two firms (High for direction only; Med for every figure; their "casual" constructs differ). Missing: any age, region, urban/rural or income split of casual players. | Medium |
+```
+
+35. **Target:** `SYNTHESIS.md`, coverage row Q4 (Auditor).
+
+Original (`SYNTHESIS.md`):
+```text
+| Q4 | Why they play | Partial | F3. One quantified all-genre survey and one small casual-specific academic sample. Missing: a peer-reviewed motivation study of Indonesian casual players. | Medium |
+```
+Replace with:
+```text
+| Q4 | Why they play | Partial | F3. One quantified all-genre survey (one Jakpat 2025 online-panel wave) and one small casual-specific academic sample. Missing: a peer-reviewed motivation study of Indonesian casual players. | Medium |
+```
+
+36. **Target:** `SYNTHESIS.md`, coverage rows Q5 and Q6 (Auditor ruling 3; A1).
+
+Original (`SYNTHESIS.md`):
+```text
+| Q5 | When, where, how long they play | Partial | F3. Daily play time, time-of-day and day-of-week are Indonesian self-report. Session length is an APAC/global vendor proxy. Missing: Indonesian casual session telemetry. | Medium |
+```
+Replace with:
+```text
+| Q5 | When, where, how long they play | Partial | F3. Daily play time, time-of-day and day-of-week are Indonesian self-report (all-genre, one online-panel wave). Session length is an APAC/global vendor proxy. Missing: Indonesian casual session telemetry. | Medium (when and why); Low (how long) |
+```
+Original (`SYNTHESIS.md`):
+```text
+| Q6 | Retention benchmarks and uninstall reasons | Partial | F4. Indonesia D1 (21%) and SEA D1/D7/D28 now exist, but only as all-genre vendor medians; genre splits are global only. Missing: any casual-specific Indonesia/SEA benchmark and any Indonesian uninstall-reason survey. | Low to Medium |
+```
+Replace with:
+```text
+| Q6 | Retention benchmarks and uninstall reasons | Partial | F4. Indonesia D1 (21%, Adjust) and SEA D1/D7/D28 (GameAnalytics, read at the primary PDF; `sources.md` S92 corrected at peer review) exist only as all-genre vendor medians from two vendors; genre splits are global only. Missing: any casual-specific Indonesia/SEA benchmark and any Indonesian uninstall-reason survey. | Low to Medium |
+```
+
+37. **Target:** `SYNTHESIS.md`, coverage rows Q7 and Q8 (Auditor; F6 stub, moderator ruling 3).
+
+Original (`SYNTHESIS.md`):
+```text
+| Q7 | Ads vs IAP, eCPM, payer conversion, spend | Partial | F5. Revenue mix (modelled), one interstitial eCPM data point, and spend brackets. Missing: rewarded/banner eCPM for Indonesia, payer conversion, ARPPU, and transaction size. | Low to Medium |
+```
+Replace with:
+```text
+| Q7 | Ads vs IAP, eCPM, payer conversion, spend | Partial | F5 (headline labelled a design inference). Revenue mix (modelled), one interstitial eCPM data point, and spend brackets. Missing: rewarded/banner eCPM for Indonesia, payer conversion, ARPPU, transaction size, and ad-vs-pay attitude data after 2021 (only a 2021 vendor survey, Low). | Low to Medium |
+```
+Original (`SYNTHESIS.md`):
+```text
+| Q8 | Payment rails and banking access | Partial | F6. Rails are documented and the e-wallet brand split exists. Missing: a player-level split by rail, and the size of the reseller market. | Medium |
+```
+Replace with:
+```text
+| Q8 | Payment rails and banking access | Partial | F5 (absorbs F6, which is kept as a pointer). Rails are documented and the e-wallet brand split exists; the unbanked share is population-level only (Theme 5). Missing: a player-level split by rail, and the size of the reseller market. | Medium |
+```
+
+38. **Target:** `SYNTHESIS.md`, coverage row Q9 (Auditor: planned items omitted).
+
+Original (`SYNTHESIS.md`):
+```text
+| Q9 | Device, network, install-size, offline | Partial | F7. OS, price tier, coverage and speed are well covered. Missing: RAM/storage distribution and offline-play preference. | Medium |
+```
+Replace with:
+```text
+| Q9 | Device, network, install-size, offline | Partial | F7. OS, price tier, coverage and speed are well covered. Missing: RAM/storage distribution, offline-play preference, data-quota behaviour, and a per-GB data cost verified at source. | Medium |
+```
+
+39. **Target:** `SYNTHESIS.md`, coverage row Q10 (F6 re-pointed; Skeptic X4).
+
+Original (`SYNTHESIS.md`):
+```text
+| Q10 | Regulatory constraints | Partial | F1, F3, F5, F6 (as constraints, per the plan's success criteria). Open: no published IGRS examiner standard for paid random rewards; PP Tunas and Permen Komdigi 9/2026 texts not read; IARC-to-IGRS conversion on Google Play unconfirmed. | High for Permen 2/2024 text; Medium for PP Tunas |
+```
+Replace with:
+```text
+| Q10 | Regulatory constraints | Partial | F1, F3, F5 (as constraints, per the plan's success criteria; F6's payment-feature constraint now sits in F5). Open: no published IGRS examiner standard for paid random rewards; PP Tunas and Permen Komdigi 9/2026 texts not read; IARC-to-IGRS conversion on Google Play unconfirmed; whether PP Tunas applies to a game not built for children. | High for Permen 2/2024 text; Medium for PP Tunas |
+```
+
+**External references**
+
+40. **Target:** `references.md` (new file in the study folder). Create it with the content below. It records the Domain Expert's retrieved sources only; the four "searched, not cited" items stay out.
+
+Original: none (new file).
+Create with:
+```text
+# External references: Indonesian casual mobile gamer usage behavior
+
+External sources used to validate labelled rationales in `SYNTHESIS.md`. They were retrieved by the Domain Expert during `/review-research` (2026-12-15), not by `/gather-evidence`, so they never went through this study's verification. None of them raises a confidence label, and none is cited as an `evidence.md` claim. Inline tags in the synthesis read `[ref: R#, see references.md]`.
+
+**Use tiers (Evidence Auditor ruling).** *Read, academic:* R1, R5, R10, R11, R12. *Industry, vendor or first-party:* R6, R7, R8, R9, R14 (labelled vendor-sourced or global proxy). *Weaker reads, never the sole support for a sentence:* R2, R3, R4, R13.
+
+| ID | Source | Venue / type | One-line finding | URL | Read status | Supports / challenges |
+|---|---|---|---|---|---|---|
+| R1 | Ryan, R. M., Rigby, C. S., & Przybylski, A. (2006). The motivational pull of video games: A self-determination theory approach. | *Motivation and Emotion*, 30(4), 344–360 (peer-reviewed) | A game's motivational pull comes from satisfying competence, autonomy and relatedness. | https://doi.org/10.1007/s11031-006-9051-8 | Read (PDF via publisher) | Supports F3: keep the depth layer optional and autonomy-preserving. |
+| R2 | Pine, R., Fleming, T., McCallum, S., & Sutcliffe, K. (2020). The effects of casual videogames on anxiety, depression, stress, and low mood: A systematic review. | *Games for Health Journal*, 9(4), 255–264 (peer-reviewed systematic review) | Casual-game effects on anxiety, stress and low mood are promising on a limited evidence base. | https://openaccess.wgtn.ac.nz/articles/journal_contribution/The_effects_of_casual_videogames_on_anxiety_depression_stress_and_low_mood_A_systematic_review/20316294 | Citation details from search records; full text not read | Supports F3 stress-relief motive (supportive only); bears on F5's rescue-node tension. |
+| R3 | Jeffries, L. B. (2010). Review of Jesper Juul, *A Casual Revolution: Reinventing Video Games and Their Players* (MIT Press). | PopMatters (book review) | Juul treats fit with the player's life, including interruptibility, as a defining property of casual games. | https://popmatters.com/120029-jesper-juuls-new-book-a-casual-revolution-2496158014.html | Review read; book not read (book page: https://jesperjuul.net/casualrevolution) | Supports F3 interruptible micro-session core (supportive only). |
+| R4 | Pielot, M., Dingler, T., San Pedro, J., & Oliver, N. (2015). When attention is not scarce: Detecting boredom from mobile phone usage. | *Proceedings of ACM UbiComp 2015* | Boredom is detectable from phone usage, and bored users were more likely to engage with suggested content. | https://techxplore.com/news/2015-09-user-consume-content.amp | Press summary read; paper PDF returned 404 | Supports F3 idle-time context at mechanism level (supportive only). |
+| R5 | La Pastina, A. C., & Straubhaar, J. D. (2005). Multiple proximities between television genres and audiences: The schism between telenovelas' global distribution and local consumption. | *Gazette*, 67(3), 271–288 (peer-reviewed) | Audiences tend to prefer local content (cultural proximity) inside macro-genres that travel (genre proximity); proximity varies by class and region within a nation. | https://doi.org/10.1177/0016549205052231 | Read (PDF: https://moody.utexas.edu/sites/default/files/straubhaar_4.pdf) | Supports F2's "global mechanic, local skin" as appeal and selection; challenges F2's comprehension mechanism; grounds sampling outside Java. |
+| R6 | Byshonkov, D. (19 Mar 2026). Sensor Tower: State of Gaming 2026. | GameDev Reports (industry newsletter summarising modelled market data; global) | Hybrid-casual was the only segment with meaningful IAP revenue growth (+20% YoY); puzzle was among the two strongest revenue-growth genres of 2025; rewarded ads reached 17.7% of ad impressions (+53.9% YoY); hyper-casual was the only segment with download growth. | https://gamedevreports.substack.com/p/sensor-tower-state-of-gaming-2026 | Read | Supports F1 (hybrid over pure hyper-casual; puzzle contested) and F5 (hybrid direction, rewarded growth). Global proxy. |
+| R7 | AppsFlyer. The State of Gaming App Marketing – 2024 Edition (data Jan 2023 to Jun 2024; page published 14 Nov 2025). | Vendor report | Hyper-casual iOS ad spend fell 34%; Android CPI rose 48%; hybrid adoption rose (19% to 26% within hyper-casual; 36% to 43% overall); whales account for a larger revenue share in SEA, up to 38%. | https://www.appsflyer.com/resources/reports/gaming-app-marketing-2024-report/ | Read | Supports F1 (pure hyper-casual decline) and F5 (hybrid direction; high price tier for a concentrated payer tail). Vendor-sourced. |
+| R8 | Godley, D. (12 Dec 2024). Mobile gaming's shift from hyper to hybrid-casual games (interview with Supersonic). | Unity blog (vendor) | Rising UA costs and falling eCPMs pushed studios from hyper-casual to hybrid-casual, prioritising LTV and retention; practitioners weigh D7; economies are designed so ads and IAP coexist. | https://unity.com/en/blog/mobile-gaming-shift-hyper-hybrid-casual | Read | Supports F1, F4 (D7 weighting) and F5. Vendor-sourced. |
+| R9 | AppMagic (23 Apr 2025). Top 10 Hybridcasual Games in Q1 2025: The Great Puzzle Takeover. | Vendor blog | Puzzle took 48% of top-10 hybrid-casual IAP revenue in Q1 2025. | https://appmagic.rocks/blog/hybridcasual-q1-2025 | Read | Supports F1's note that puzzle is the most contested hybrid-casual segment. Vendor-sourced; top-10 IAP only. |
+| R10 | Drachen, A., Lundquist, E. T., Kung, Y., Rao, P. S., Klabjan, D., Sifa, R., & Runge, J. (2016). Rapid prediction of player retention in free-to-play mobile games. | arXiv:1607.03202 (AIIDE-16 draft) | For about 130,000 players of one casual puzzle game, single-session data had minimal power to predict day 7 to 14 retention; a one-week window predicted far better. | https://arxiv.org/abs/1607.03202 | Read | Supports F4's choice of D7 as the decision metric with D1 as a floor. Single-title study; rationale only, not a benchmark. |
+| R11 | Zendle, D., & Cairns, P. (2018). Video game loot boxes are linked to problem gambling: Results of a large-scale survey. | *PLoS ONE*, 13(11), e0206767 (peer-reviewed) | In n = 7,422, loot-box spending was associated with problem-gambling severity far more strongly than other in-game spending (η² 0.054 vs 0.004); causality unresolved. | https://doi.org/10.1371/journal.pone.0206767 | Read | Supports F5's "no paid randomness" constraint. |
+| R12 | Xiao, L. Y. (2023). Loot Box State of Play 2023: Law, Regulation, Policy, and Enforcement Around the World. | Stanford-Vienna TTLF Working Paper No. 110 | Probability disclosure is mandatory in Taiwan, South Korea and China, and gambling law has been enforced against loot boxes in Belgium and other states; Indonesia is not mentioned. | https://law.stanford.edu/wp-content/uploads/2023/12/TTLF-WP-110-Xiao.pdf | Read | Supports F5's constraint and is consistent with Theme 7 (no explicit Indonesian rule on gacha). |
+| R13 | ECU News Services (28 Apr 2008). ECU study shows casual video games relieve stress (Russoniello et al.). | University press release on a PopCap-sponsored randomized study | Playing Bejeweled 2, Peggle and Bookworm Adventures was associated with mood and stress benefits. | https://news.ecu.edu/2008/04/28/ecu-study-shows-casual-video-games-relieve-stress/ | Press release read; study not read | Supports F3 stress-relief motive (supportive only; sponsor-funded). |
+| R14 | Android Developers Blog (Sep 2022). Optimize for Android (Go edition): Lessons from Google apps, Part 1. | First-party platform engineering guidance | On entry-level devices, crashes from high memory use are a first-class KPI; tactics include RGB_565 bitmaps, which halve per-pixel memory. | https://android-developers.googleblog.com/2022/09/optimize-for-android-go-lessons-from-google-apps-part-1.html | Read | Supports F7's memory budget at the entry tier. App guidance, not game guidance. |
+
+**Searched, not cited:** a Distomo localization-uplift figure (seen only second-hand on vendor blogs); AppMagic's Q3 2025 hybrid-casual post (search results only); the Pielot et al. paper PDF (404); a PubMed abstract page (cookie wall).
+```
+
+### Legend
+
+- **Robust:** survives the debate as written. It maps to a Structural UX Lever and is grounded in `evidence.md`.
+- **Strengthen:** valuable but flawed. One concrete action applies: narrow the claim, recalibrate confidence, add a caveat, or get corroboration. The finding keeps its `F#`.
+- **Unsupported:** not grounded enough to stand, or a surface-level UI, colour, button or micro-copy tweak. It moves to `## Gaps & caveats` in the inline-bold form `**F# — <name> — Unsupported:**`, and its ID is retired, never reused.
+- **Confidence Δ:** ↑ raised, ↓ lowered, unchanged. For litreview it refers to the explicit confidence label. External sources (R#) never raise a label.
+- **Stub:** an `F#` kept as a one-line numbered item that points to the finding now carrying its content (here F6 to F5). It is still a defined `F#` for coverage and PRD §2.1.
+- **[ref: R#]:** an external source logged in `references.md`, used only to validate a labelled rationale.

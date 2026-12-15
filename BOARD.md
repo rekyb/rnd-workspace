@@ -13,9 +13,7 @@ _Last updated: 2026-12-15_
 
 ## Active
 
-| Research | Type | Started | Status |
-|---|---|---|---|
-| [Indonesian Casual Mobile Gamer Usage Behavior](research/2026-12-15-indonesia-casual-mobile-gamer-behavior/) | litreview | 2026-12-15 | Active — plan in review |
+No active research — run `/new-research` to start one.
 
 ## Closed &amp; archived
 
@@ -23,6 +21,7 @@ Past studies, most recent first.
 
 | Research | Type | Started | Closed | Status |
 |---|---|---|---|---|
+| [Indonesian Casual Mobile Gamer Usage Behavior](research/2026-12-15-indonesia-casual-mobile-gamer-behavior/) | litreview | 2026-12-15 | 2026-12-15 | Closed — Q1–Q10 partial · Q11 unanswered |
 | [Profile & Achievements in Tycoon Games](research/2026-12-15-profile-achievements-tycoon-games/) | benchmark | 2026-12-15 | 2026-12-15 | Closed — Q1–Q6 partial · Q7,Q8 unanswered |
 | [Post-Signup Handoff to the First-Run Learning Home](research/2026-07-28-post-signup-handoff-first-run-home/) | benchmark | 2026-07-28 | 2026-08-07 | Closed — Q2,Q3,Q5 answered · Q1,Q4 partial · Q6 unanswered |
 | [Learning Home Layout & Information Architecture](research/2026-07-29-learning-home-layout-and-ia/) | benchmark | 2026-07-29 | 2026-07-30 | Closed — Q1,Q5 answered · Q2,Q3,Q4 partial · Q6 withdrawn |
