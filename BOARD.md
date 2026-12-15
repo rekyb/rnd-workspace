@@ -13,7 +13,9 @@ _Last updated: 2026-12-15_
 
 ## Active
 
-No active research — run `/new-research` to start one.
+| Research | Type | Started | Status |
+|---|---|---|---|
+| [SEA Casual Block-Puzzle Games — Market and Design](research/2026-12-15-sea-casual-block-puzzle-games/) | litreview | 2026-12-15 | Active — plan in review |
 
 ## Closed &amp; archived
 
