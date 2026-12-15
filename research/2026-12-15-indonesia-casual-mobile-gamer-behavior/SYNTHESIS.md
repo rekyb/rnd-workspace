@@ -82,7 +82,9 @@ Indonesia leads Southeast Asia on game downloads and ranked third worldwide on G
 
 **Designer's read.** The measured pattern is play that fills free and waiting time, with an evening and weekend peak in *when* people play. Session length is known only from an APAC vendor proxy (about 5 minutes). Whether evening and weekend sessions are also longer is a hypothesis, not a finding.
 
-\1- Southeast Asia, all genres: the median game has D1 18.28%, D7 3.33% and D28 0.82% (GameAnalytics 2025, 2024 data). In Indonesia, D1 across all genres is 21% (Adjust 2026). Roughly 1 in 5 players returns the next day and under 1 in 100 is still playing at four weeks. (confidence: Med; all-genre, vendor-sourced, not market-representative; SEA proxy for the GameAnalytics figures) [S92][S210]
+## Theme 4 — Retention is the binding constraint, and Asia retains worst
+
+- Southeast Asia, all genres: the median game has D1 18.28%, D7 3.33% and D28 0.82% (GameAnalytics 2025, 2024 data). In Indonesia, D1 across all genres is 21% (Adjust 2026). Roughly 1 in 5 players returns the next day and under 1 in 100 is still playing at four weeks. (confidence: Med; all-genre, vendor-sourced, not market-representative; SEA proxy for the GameAnalytics figures) [S92][S210]
 - By genre (global only): hyper-casual and hybrid-casual have the highest D1 (27%); action has the longest sessions but a D1 of 19%; multiplayer games have the lowest retention overall despite the longest sessions. No source gives MOBA retention for Indonesia or SEA; MOBA's lead in the region is reach and revenue, not measured retention. (confidence: Med; global proxy, vendor-sourced) [S92][S210]
 - In GameAnalytics 2024, median D7 is 3.4 to 3.9% and top-quartile D1 is 26 to 28%. 75% of games keep under 3% at D28. Asia has the weakest retention of any region, and Android trails iOS. (confidence: Med; vendor-sourced, global and APAC proxy) [S74]
 - Adjust 2025: all-genre D1 averages 27%, and hypercasual and hybrid-casual have the highest D1. (confidence: Med; vendor-sourced, global proxy) [S75]
@@ -143,7 +145,8 @@ Each implication names the Structural Lever(s) it moves, per `PLAN.md`'s success
 1. **F1 — Genre architecture: a puzzle or light-simulation core with a progression spine, not a one-mechanic hyper-casual or a casino game.**
    - **Lever:** Core Interaction Paradigm; Cognitive Load.
    - **Evidence:** Casual sub-genres win downloads (8 of the top 10 in Q1 2025), but only match-3, sandbox sim, virtual casino and tycoon reach the revenue top 10 [S2][S3]. Puzzle, board and card retain best over the medium term (global proxy) [S74]. The audience skews female for puzzle and simulation [S50][S55][S53].
-   - **Recommendation:** choose a core mechanic from block or match puzzle or sandbox-style light simulation, the casual sub-genres with a download or revenue rank in Q1 2025. Wrapping it in a long progression structure (levels, a meta-layer to build or decorate) that IAP can be sold into is a hypothesis, inferred from match-3's revenue rank, not a finding; test it in soft launch.\n   - **Constraint (Q10):** rule out domino/gaple/casino formats despite their revenue rank. Any chance-wager mechanic forces 18+ [S168]. Transferable chips are the exact mechanic that got Higgs Domino removed from the stores [S189][S190]. Confirm with Indonesian counsel before launch.
+   - **Recommendation:** choose a core mechanic from block or match puzzle or sandbox-style light simulation, the casual sub-genres with a download or revenue rank in Q1 2025. Wrapping it in a long progression structure (levels, a meta-layer to build or decorate) that IAP can be sold into is a hypothesis, inferred from match-3's revenue rank, not a finding; test it in soft launch.
+   - **Constraint (Q10):** rule out domino/gaple/casino formats despite their revenue rank. Any chance-wager mechanic forces 18+ [S168]. Transferable chips are the exact mechanic that got Higgs Domino removed from the stores [S189][S190]. Confirm with Indonesian counsel before launch.
    - **Confidence:** Medium. Sub-genre ranks come from one modelled dataset for one quarter.
 
 2. **F2 — Mental-model transfer: set the proven mechanic inside an everyday Indonesian schema.**
@@ -162,7 +165,8 @@ Each implication names the Structural Lever(s) it moves, per `PLAN.md`'s success
    - **Recommendation:**
      - Make the atomic unit (one level or one order cycle) completable inside a few minutes.
      - Persist state on every action so an interruption costs nothing.
-\1 Whether evening and weekend sessions are longer is not measured (S76 shows when people play, not for how long); treat this layer as a hypothesis for soft-launch telemetry.\n     - Schedule live events for the evening window and for weekends.
+     - Add a longer, optional layer (events, a meta build, a weekly challenge) that pays off in evening and weekend sessions. Whether evening and weekend sessions are longer is not measured (S76 shows when people play, not for how long); treat this layer as a hypothesis for soft-launch telemetry.
+     - Schedule live events for the evening window and for weekends.
    - **Constraint (Q10):** if social features are added, a 3+/7+ rating forbids chat, and 13+/15+ requires filtered chat [S168]. PP Tunas reportedly requires chat closed for under-16s [S177]. Prefer non-chat social mechanics such as asynchronous gifting or leaderboards. Re-confirm leaderboards with counsel.
    - **Confidence:** Medium for time-of-day and context; Low for session length (proxy only).
 
@@ -170,8 +174,10 @@ Each implication names the Structural Lever(s) it moves, per `PLAN.md`'s success
    - **Lever:** Time-to-Aha; Flow Topology.
    - **Evidence:**
      - Median D7 is single-digit and declining [S74][S75].
-\1     - Indonesia's all-genre D1 is 21%, and the median SEA game keeps 0.82% of players at D28 [S92][S210].\n     - More than half of gaming apps are uninstalled within 30 days [S82].
-\1 (Low: vendor interpretation, not a user survey).
+     - Asia retains worst [S74].
+     - Indonesia's all-genre D1 is 21%, and the median SEA game keeps 0.82% of players at D28 [S92][S210].
+     - More than half of gaming apps are uninstalled within 30 days [S82].
+     - Vendor reading links day-1 uninstalls to a gap between the ad's promise and the game [S82] (Low: vendor interpretation, not a user survey).
    - **Recommendation:**
      - Put the core mechanic in the player's hands in the first session, before any account, permission or download gate.
      - Make the first reward land inside the first session.
@@ -577,7 +583,8 @@ Mirrors `sources.md`.
 | S206 | DDTCNews, "PPN digital dipungut platform asing, begini skema dan syaratnya" | https://news.ddtc.co.id/berita/nasional/1811010/ppn-digital-dipungut-platform-asing-begini-skema-dan-syaratnya | found | 2026-12-15 | Tax news; search summary only. |
 | S207 | Makarim & Taira S., "Safe Zone: Indonesia Launches 2026 Game Rating System" | https://www.makarim.com/news/safe-zone-indonesia-launches-2026-game-rating-system | found | 2026-12-15 | Law-firm summary; TLS certificate error; gated — not accessed. |
 | S208 | AHP Client Update, 26 Nov 2025 (PDF) | https://www.ahp.id/clientalert/AHPClientUpdate-26November2025.pdf | found | 2026-12-15 | Law-firm client alert; compressed text not parsed; gated — not accessed. |
-\1| S210 | Adjust, "Gaming App Insights Report 2026" (data Jan 2024–Jan 2026), 2026, PDF | https://a.storyblok.com/f/47007/x/20551740ee/gaming-app-insights-report-2026.pdf | found | 2026-12-15 | Measurement-vendor report (primary of S75). Vendor-sourced, client-base benchmark, not market-representative. Added in the 2026-12-15 retention follow-up. |
+| S209 | Bisnis.com, "Ada IGRS, apa urgensi PP Tunas bagi ekosistem gim dan kepastian investasi", May 2026 | https://teknologi.bisnis.com/read/20260515/101/1973879/ada-igrs-apa-urgensi-pp-tunas-bagi-ekosistem-gim-dan-kepastian-investasi | found | 2026-12-15 | Press; HTTP 403; gated — not accessed. |
+| S210 | Adjust, "Gaming App Insights Report 2026" (data Jan 2024–Jan 2026), 2026, PDF | https://a.storyblok.com/f/47007/x/20551740ee/gaming-app-insights-report-2026.pdf | found | 2026-12-15 | Measurement-vendor report (primary of S75). Vendor-sourced, client-base benchmark, not market-representative. Added in the 2026-12-15 retention follow-up. |
 
 ## Gaps & caveats
 
