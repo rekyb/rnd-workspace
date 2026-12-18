@@ -1,0 +1,66 @@
+# Research: SEA Block-Puzzle Game Growth — Market Trajectory and Player Acquisition
+
+- **Status:** Active
+- **Type:** litreview
+- **Started:** 2026-12-18
+- **Researcher:** Claude (acting Senior UI/UX Designer)
+- **Coverage:** <written by /close-research from the synthesis coverage table>
+
+## Goal
+Build an evidence base on **growth** for casual block-puzzle games in Southeast Asia,
+in two senses, as input to two decisions the user has not yet made. The user has **no
+game yet**: this study comes before the build, not after it.
+
+1. **Market trajectory → genre and format choice.** Is block puzzle (and which format of
+   it) still growing in the five SEA markets, or saturating? How do downloads and
+   revenue trend for block puzzle and for the casual and puzzle sub-genres around it,
+   and how have recent entrants reached the charts? This informs whether to build a
+   block puzzle at all, and in which format.
+2. **Player acquisition → launch and growth plan.** How do games in this genre acquire
+   players: paid UA and its economics (CPI, payback), organic channels (store search,
+   featuring, pre-registration), ad creatives, social and influencer channels, publisher
+   deals, and the soft-launch-to-scale path, and what of this a small team with no
+   existing game and no UA budget can reach. This informs the go-to-market plan.
+
+Findings must be structural, per the workspace high-impact mandate: they shape the
+format choice, the acquisition funnel from ad or store page to the first board, and the
+soft-launch gate sequence. A growth ranking or a channel list alone is decision support,
+not a finding. Market-only results that move no structural lever are carried as
+decision support inside an `F#`, or the study ends in a No-Go verdict for that decision.
+
+## Scope
+- **In:**
+  - casual block-puzzle games on mobile (endless-grid, level-grid, sliding/jam,
+    tetromino, mixed), with casual and puzzle sub-genres (match-3, merge, sort, screw,
+    word, hybrid-casual) as context where block-specific data does not exist;
+  - five SEA markets: Indonesia, Philippines, Vietnam, Thailand and Malaysia;
+  - global data as labelled **global proxy** where SEA data is missing;
+  - market reports, ad-network, attribution and analytics benchmarks, store
+    documentation, publisher and developer postmortems and talks, academic research on
+    app-store and ad-driven acquisition, and primary legal texts and store policies,
+    2022–2026.
+- **Out:**
+  - core loop, difficulty, onboarding and in-game monetization design (answered by the
+    closed SEA block-puzzle study; reused, not re-gathered);
+  - the user's tycoon game (a separate project);
+  - Singapore, Myanmar, Cambodia, Laos, Brunei and Timor-Leste, except as reference
+    points;
+  - PC, console and web games;
+  - primary research (no surveys, interviews, CPI tests or soft launches are fielded
+    from here);
+  - paid reports and tools (only their free summaries are used);
+  - recreating any specific existing game: we study the genre, and the game is the
+    user's own design.
+
+## Corpus & questions
+- **Provided corpus:** none yet. Put any PDFs or reports in `corpus/` (gitignored).
+- **Prior studies reused:**
+  - `research/2026-12-15-sea-casual-block-puzzle-games` (`evidence.md`, S1–S229);
+  - `research/2026-12-15-indonesia-casual-mobile-gamer-behavior` (`evidence.md`, S1–S210).
+- **Research questions:** Q1–Q12 in `PLAN.md` (Q10 withdrawn at plan review; Q12 deferred to a creative/CPI test and soft launch).
+
+## Log
+- 2026-12-18 — research created (type: litreview). Goal confirmed with the user: growth in both senses (market trajectory and player acquisition); SEA five markets plus global benchmarks as labelled proxies; block puzzle in focus with casual as context; feeds both the genre/format choice and the launch and growth plan; the user has no game yet.
+- 2026-12-18 — PLAN.md reviewed by the Principal Researcher (Mode A): approve-with-fixes. All 6 must-fixes and 10 should-fixes applied (Q10 withdrawn, Run B split into B1/B2, D1 restated as amend-prior-F1-or-No-Go, vendor-bias confidence caps, Run A gated-report precondition).
+- 2026-12-18 — User approved the plan.
+- 2026-12-18 — Evidence gathered (/gather-evidence, run by hand from the command file): seven research passes over the four plan runs (A, B1, B2, C), no gap-fill round; `corpus/` empty, so gated reports were not accessed. sources.md holds 178 new sources (all `found`; 12 gated, ISP-blocked or HTTP-error rows never cited as support) plus 16 prior-study sources re-read under their prior IDs. evidence.md holds 191 verified claims (Q1 24, Q2 15, Q3 11, Q4 16, Q5 17, Q6 18, Q7 22, Q8 24, Q9 11, Q11 33), 79 refuted or weak claims quarantined, 55 declared gaps, 29 researcher inferences kept apart from the claims, and a single-dataset register. EVIDENCE.pdf rendered for reading.

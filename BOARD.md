@@ -9,11 +9,16 @@ and close and projects are created. The source of truth is each study's own
 `README.md` (`Status`, `Started`, `Informed by`, `Design system`). The design half has
 no registry by design — see `.claude/references/design-projects.md`.
 
-_Last updated: 2026-12-16_
+_Last updated: 2026-12-18_
 
 ## Active
 
-No active research — run `/new-research` to start one.
+The currently active studies (several may run in parallel — one line per study in
+`.claude/.active-research`; each terminal focuses on one via `/focus-research`).
+
+| Research | Type | Started | Status |
+|---|---|---|---|
+| [SEA Block-Puzzle Game Growth — Market Trajectory and Player Acquisition](research/2026-12-18-sea-block-puzzle-game-growth/) | litreview | 2026-12-18 | Active — evidence gathered; next step `/synth-findings` |
 
 ## Closed &amp; archived
 
