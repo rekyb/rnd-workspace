@@ -9,7 +9,7 @@ and close and projects are created. The source of truth is each study's own
 `README.md` (`Status`, `Started`, `Informed by`, `Design system`). The design half has
 no registry by design — see `.claude/references/design-projects.md`.
 
-_Last updated: 2026-12-18_
+_Last updated: 2026-12-19_
 
 ## Active
 
@@ -18,7 +18,7 @@ The currently active studies (several may run in parallel — one line per study
 
 | Research | Type | Started | Status |
 |---|---|---|---|
-| [SEA Block-Puzzle Game Growth — Market Trajectory and Player Acquisition](research/2026-12-18-sea-block-puzzle-game-growth/) | litreview | 2026-12-18 | Active — evidence gathered; next step `/synth-findings` |
+| [SEA Puzzle Mobile Game Player Profile](research/2026-12-19-sea-puzzle-mobile-game-player-profile/) | litreview | 2026-12-19 | Active — synthesized and peer-reviewed; Go (D1); No-Go (D2, D3, D4); ready for /close-research |
 
 ## Closed &amp; archived
 
@@ -26,6 +26,7 @@ Past studies, most recent first.
 
 | Research | Type | Started | Closed | Status |
 |---|---|---|---|---|
+| [SEA Block-Puzzle Game Growth — Market Trajectory and Player Acquisition](research/2026-12-18-sea-block-puzzle-game-growth/) | litreview | 2026-12-18 | 2026-12-19 | Closed — Q2–Q9,Q11 partial · Q1,Q12 unanswered · Q10 withdrawn · Go (D2); No-Go (D1) |
 | [SEA Casual Block-Puzzle Games — Market and Design](research/2026-12-15-sea-casual-block-puzzle-games/) | litreview | 2026-12-15 | 2026-12-16 | Closed — Q1–Q11 partial · Q12 unanswered |
 | [Indonesian Casual Mobile Gamer Usage Behavior](research/2026-12-15-indonesia-casual-mobile-gamer-behavior/) | litreview | 2026-12-15 | 2026-12-15 | Closed — Q1–Q10 partial · Q11 unanswered |
 | [Profile & Achievements in Tycoon Games](research/2026-12-15-profile-achievements-tycoon-games/) | benchmark | 2026-12-15 | 2026-12-15 | Closed — Q1–Q6 partial · Q7,Q8 unanswered |
@@ -50,4 +51,4 @@ own `README.md`; start one with `/new-design <name>`.
 
 | Project | Status | Started | Informed by | Design system | PRD | Prototype |
 |---|---|---|---|---|---|---|
-| [Learner Acquisition &amp; Onboarding](design/onboarding-solve-edu/) | Active | 2026-07-21 | [unified-onboarding-synthesis-and-patterns](research/2026-07-20-unified-onboarding-synthesis-and-patterns/) | independent _(settled 2026-07-28; will not migrate)_ | ✓ | ✓ |
+| [Learner Acquisition &amp; Onboarding](design/onboarding-solve-edu/) | Shipped | 2026-07-21 | [unified-onboarding-synthesis-and-patterns](research/2026-07-20-unified-onboarding-synthesis-and-patterns/) | independent _(settled 2026-07-28; will not migrate)_ | ✓ | ✓ |
