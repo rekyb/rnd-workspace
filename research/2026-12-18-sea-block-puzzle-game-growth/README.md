@@ -5,6 +5,7 @@
 - **Started:** 2026-12-18
 - **Researcher:** Claude (acting Senior UI/UX Designer)
 - **Coverage:** <written by /close-research from the synthesis coverage table>
+- **Verdict:** Go (D2); No-Go: Low Research Leverage (D1)
 
 ## Goal
 Build an evidence base on **growth** for casual block-puzzle games in Southeast Asia,
@@ -64,3 +65,5 @@ decision support inside an `F#`, or the study ends in a No-Go verdict for that d
 - 2026-12-18 — PLAN.md reviewed by the Principal Researcher (Mode A): approve-with-fixes. All 6 must-fixes and 10 should-fixes applied (Q10 withdrawn, Run B split into B1/B2, D1 restated as amend-prior-F1-or-No-Go, vendor-bias confidence caps, Run A gated-report precondition).
 - 2026-12-18 — User approved the plan.
 - 2026-12-18 — Evidence gathered (/gather-evidence, run by hand from the command file): seven research passes over the four plan runs (A, B1, B2, C), no gap-fill round; `corpus/` empty, so gated reports were not accessed. sources.md holds 178 new sources (all `found`; 12 gated, ISP-blocked or HTTP-error rows never cited as support) plus 16 prior-study sources re-read under their prior IDs. evidence.md holds 191 verified claims (Q1 24, Q2 15, Q3 11, Q4 16, Q5 17, Q6 18, Q7 22, Q8 24, Q9 11, Q11 33), 79 refuted or weak claims quarantined, 55 declared gaps, 29 researcher inferences kept apart from the claims, and a single-dataset register. EVIDENCE.pdf rendered for reading.
+- 2026-12-19 — Synthesis written (/synth-findings, type litreview): 10 themes, 3 design implications (F1 creative-to-first-board fidelity, F2 store page as a tested entry node, F3 consent and permission asks after the first board), a per-country acquisition table. Split verdict: Go (D2); No-Go: Low Research Leverage (D1), so no F# for D1 and the prior SEA F1 stands unamended. Coverage: Q1-Q9 and Q11 Partial, Q10 Withdrawn, Q12 Unanswered (deferred). Principal Researcher QA (Mode B) ran: readiness revise, 14 items flagged, 3 prose auto-fixes.
+- 2026-12-19 — Peer review recorded (/review-research: Skeptic, Domain Expert, Evidence Auditor, moderated by the Principal Researcher, Mode C). Verdicts: 0 Robust, 2 Strengthen (F1, F2), 1 Strengthen (fold) (F3 into F2), 0 Unsupported. D2 Go and D1 No-Go: Low Research Leverage confirmed. All 49 actions applied on user approval: F1 split into a Med core-gameplay floor and a Low first-board hypothesis (headline Medium to Low); F2 rewritten as one ordered acquisition path with a 200 MB install threshold, F3 folded in and kept as a retired stub; Q1 to Unanswered, Q2 and Q3 Partial with a coverage-contract amendment raised; all 14 Mode B QA items resolved; S74 venue corrected in sources.md and evidence.md; evidence.md line 173 High to Med; references.md (R1 to R6) created.
