@@ -15,10 +15,10 @@ Each study folder has the same files: `README.md` (goal, status, coverage, verdi
 3. **SEA block-puzzle game growth** (2026-12-18, closed): market trajectory and player acquisition (findings F1 and F2; F3 folded into F2). This handoff lives here.
    - `research/2026-12-18-sea-block-puzzle-game-growth/SYNTHESIS.md` · `SEA-block-puzzle-growth-REPORT.pdf` · `EVIDENCE.pdf`
    - `research/2026-12-18-sea-block-puzzle-game-growth/evidence.md` · `sources.md` · `references.md` · `PLAN.md` · `README.md`
-4. **SEA puzzle mobile game player profile** (2026-12-19, peer-reviewed, not yet closed): who the player is, children and teens, motives, sessions, spend, platforms; the audience and age-rating decision (finding F1).
+4. **SEA puzzle mobile game player profile** (2026-12-19, closed): who the player is, children and teens, motives, sessions, spend, platforms; the audience and age-rating decision (finding F1).
    - `research/2026-12-19-sea-puzzle-mobile-game-player-profile/SYNTHESIS.md` · `SEA-puzzle-player-profile-REPORT.pdf`
    - `research/2026-12-19-sea-puzzle-mobile-game-player-profile/evidence.md` · `sources.md` · `references.md` · `PLAN.md` · `README.md`
-5. **Cross-study pattern library:** `research/PATTERNS.md`, section "Casual game loop, monetization & platform (Indonesia / SEA)": reusable design principles harvested from studies 1 to 3 (study 4 is added when it closes).
+5. **Cross-study pattern library:** `research/PATTERNS.md`, section "Casual game loop, monetization & platform (Indonesia / SEA)": reusable design principles harvested from studies 1 to 4, including "Audience-uncertainty default" from study 4.
 
 Not relevant to this game: `research/2026-12-15-profile-achievements-tycoon-games` (a different, tycoon game) and the 2026-07 education-app studies.
 

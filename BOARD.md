@@ -18,7 +18,7 @@ The currently active studies (several may run in parallel — one line per study
 
 | Research | Type | Started | Status |
 |---|---|---|---|
-| [SEA Puzzle Mobile Game Player Profile](research/2026-12-19-sea-puzzle-mobile-game-player-profile/) | litreview | 2026-12-19 | Active — synthesized and peer-reviewed; Go (D1); No-Go (D2, D3, D4); ready for /close-research |
+| _No active studies._ | | | |
 
 ## Closed &amp; archived
 
@@ -26,6 +26,7 @@ Past studies, most recent first.
 
 | Research | Type | Started | Closed | Status |
 |---|---|---|---|---|
+| [SEA Puzzle Mobile Game Player Profile](research/2026-12-19-sea-puzzle-mobile-game-player-profile/) | litreview | 2026-12-19 | 2026-12-19 | Closed — Q1–Q8 partial · Q9,Q10 unanswered · Go (D1); No-Go (D2, D3, D4) |
 | [SEA Block-Puzzle Game Growth — Market Trajectory and Player Acquisition](research/2026-12-18-sea-block-puzzle-game-growth/) | litreview | 2026-12-18 | 2026-12-19 | Closed — Q2–Q9,Q11 partial · Q1,Q12 unanswered · Q10 withdrawn · Go (D2); No-Go (D1) |
 | [SEA Casual Block-Puzzle Games — Market and Design](research/2026-12-15-sea-casual-block-puzzle-games/) | litreview | 2026-12-15 | 2026-12-16 | Closed — Q1–Q11 partial · Q12 unanswered |
 | [Indonesian Casual Mobile Gamer Usage Behavior](research/2026-12-15-indonesia-casual-mobile-gamer-behavior/) | litreview | 2026-12-15 | 2026-12-15 | Closed — Q1–Q10 partial · Q11 unanswered |

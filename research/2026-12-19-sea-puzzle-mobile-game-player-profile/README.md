@@ -1,10 +1,11 @@
 # Research: SEA Puzzle Mobile Game Player Profile
 
-- **Status:** Active
+- **Status:** Closed
+- **Closed:** 2026-12-19
 - **Type:** litreview
 - **Started:** 2026-12-19
 - **Researcher:** Claude (acting Senior UI/UX Designer)
-- **Coverage:** <written by /close-research from the synthesis coverage table>
+- **Coverage:** Q1,Q2,Q3,Q4,Q5,Q6,Q7,Q8 partial (Q1,Q3 to Q8 as D2 to D4 decision support under No-Go, no F#) · Q9 unanswered (no sized segments in literature; → segmentation survey) · Q10 unanswered (deferred to concept survey, playtest and creative test)
 - **Verdict:** Go (D1); No-Go: Low Research Leverage (D2, D3, D4)
 
 ## Goal
@@ -37,3 +38,4 @@ Per the workspace mandate, findings must be structural (they reshape the core au
 - 2026-12-19 — evidence gathered (/gather-evidence, six research passes over Runs A to C). 69 sources (all found; 47 cited as support, 8 gated or blocked); 113 verified claims (74 new, 39 reused from the three prior studies); 69 refuted or weak claims quarantined; 43 declared gaps. Coverage: Q2, Q4, Q5, Q6, Q8 partial; Q1, Q3, Q7 thin; Q9 none (no sized segments); Q10 deferred.
 - 2026-12-19 — synthesis written (litreview): 7 themes, 1 design implication (F1, mixed-audience default, Go for D1), D2/D3/D4 recorded as No-Go: Low Research Leverage with decision support; per-country profile table as decision support. Coverage: Q1 to Q8 partial, Q9 and Q10 unanswered. Principal Researcher QA (Mode B) ran: readiness revise, 13 items flagged inline, 1 prose fix. PDF rendered: `SEA-puzzle-player-profile-REPORT.pdf` (19 pages, pre-peer-review draft).
 - 2026-12-19 — peer review recorded (Skeptic, Domain Expert, Evidence Auditor; Principal Researcher Mode C): 1 Robust, 12 Strengthen, 0 Unsupported; split verdict unchanged (Go D1; No-Go D2, D3, D4). All 53 actions applied with user approval (44 SYNTHESIS.md, 7 evidence.md incl. one reused MY claim (114 verified), 1 README.md, references.md created with R1 to R7); all 16 QA callouts resolved. PDF regenerated.
+- 2026-12-19 — research closed. PATTERNS.md updated by the Principal Designer (Mode P).
